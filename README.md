@@ -1,5 +1,5 @@
 # Demo 2D project mechanics
-Demo gif will be here:
+Demo gif will be here (loading):
 
 <img alt="demo is loaging" src="https://github.com/maXZimillian/The_Elder_Fire_2D_Mechanics/blob/main/RepoResources/EFDemo_1.gif?raw=true"/></code>
 #
