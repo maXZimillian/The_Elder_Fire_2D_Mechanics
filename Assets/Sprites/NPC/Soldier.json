@@ -1,0 +1,145 @@
+{ "frames": [
+   {
+    "filename": "Idle_0",
+    "frame": { "x": 0, "y": 0, "w": 45, "h": 45 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 45, "h": 45 },
+    "sourceSize": { "w": 45, "h": 45 },
+    "duration": 100
+   },
+   {
+    "filename": "Idle_1",
+    "frame": { "x": 45, "y": 0, "w": 45, "h": 45 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 45, "h": 45 },
+    "sourceSize": { "w": 45, "h": 45 },
+    "duration": 100
+   },
+   {
+    "filename": "Idle_2",
+    "frame": { "x": 90, "y": 0, "w": 45, "h": 45 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 45, "h": 45 },
+    "sourceSize": { "w": 45, "h": 45 },
+    "duration": 100
+   },
+   {
+    "filename": "Idle_3",
+    "frame": { "x": 135, "y": 0, "w": 45, "h": 45 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 45, "h": 45 },
+    "sourceSize": { "w": 45, "h": 45 },
+    "duration": 100
+   },
+   {
+    "filename": "Idle_4",
+    "frame": { "x": 180, "y": 0, "w": 45, "h": 45 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 45, "h": 45 },
+    "sourceSize": { "w": 45, "h": 45 },
+    "duration": 100
+   },
+   {
+    "filename": "Idle_5",
+    "frame": { "x": 225, "y": 0, "w": 45, "h": 45 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 45, "h": 45 },
+    "sourceSize": { "w": 45, "h": 45 },
+    "duration": 100
+   },
+   {
+    "filename": "Walk_0",
+    "frame": { "x": 0, "y": 45, "w": 45, "h": 45 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 45, "h": 45 },
+    "sourceSize": { "w": 45, "h": 45 },
+    "duration": 100
+   },
+   {
+    "filename": "Walk_1",
+    "frame": { "x": 45, "y": 45, "w": 45, "h": 45 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 45, "h": 45 },
+    "sourceSize": { "w": 45, "h": 45 },
+    "duration": 100
+   },
+   {
+    "filename": "Walk_2",
+    "frame": { "x": 90, "y": 45, "w": 45, "h": 45 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 45, "h": 45 },
+    "sourceSize": { "w": 45, "h": 45 },
+    "duration": 100
+   },
+   {
+    "filename": "Walk_3",
+    "frame": { "x": 135, "y": 45, "w": 45, "h": 45 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 45, "h": 45 },
+    "sourceSize": { "w": 45, "h": 45 },
+    "duration": 100
+   },
+   {
+    "filename": "Walk_4",
+    "frame": { "x": 180, "y": 45, "w": 45, "h": 45 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 45, "h": 45 },
+    "sourceSize": { "w": 45, "h": 45 },
+    "duration": 100
+   },
+   {
+    "filename": "Walk_5",
+    "frame": { "x": 225, "y": 45, "w": 45, "h": 45 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 45, "h": 45 },
+    "sourceSize": { "w": 45, "h": 45 },
+    "duration": 100
+   },
+   {
+    "filename": "Walk_6",
+    "frame": { "x": 270, "y": 45, "w": 45, "h": 45 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 45, "h": 45 },
+    "sourceSize": { "w": 45, "h": 45 },
+    "duration": 100
+   },
+   {
+    "filename": "Walk_7",
+    "frame": { "x": 315, "y": 45, "w": 45, "h": 45 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 45, "h": 45 },
+    "sourceSize": { "w": 45, "h": 45 },
+    "duration": 100
+   }
+ ],
+ "meta": {
+  "app": "http://www.aseprite.org/",
+  "version": "1.2.21-dev",
+  "image": "Soldier.png",
+  "format": "RGBA8888",
+  "size": { "w": 360, "h": 90 },
+  "scale": "1",
+  "frameTags": [
+  ],
+  "layers": [
+   { "name": "Idle", "opacity": 255, "blendMode": "normal" },
+   { "name": "Walk", "opacity": 255, "blendMode": "normal" }
+  ],
+  "slices": [
+  ]
+ }
+}

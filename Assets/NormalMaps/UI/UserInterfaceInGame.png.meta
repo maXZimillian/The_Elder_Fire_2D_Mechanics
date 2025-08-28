@@ -1,0 +1,875 @@
+fileFormatVersion: 2
+guid: 5dd8e27434a14f14f9dbe4a0fff31daf
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5771025639931144492
+    second: UserInterfaceInGame_1
+  - first:
+      213: 5759718903617304060
+    second: UserInterfaceInGame_2
+  - first:
+      213: 6458276667890811789
+    second: UserInterfaceInGame_3
+  - first:
+      213: -3067644577690410998
+    second: UserInterfaceInGame_4
+  - first:
+      213: -6712937541963274289
+    second: UserInterfaceInGame_5
+  - first:
+      213: 7551272715870671715
+    second: UserInterfaceInGame_6
+  - first:
+      213: -2522147999391746493
+    second: UserInterfaceInGame_7
+  - first:
+      213: 7846724654231098796
+    second: UserInterfaceInGame_8
+  - first:
+      213: -6277587775954672066
+    second: UserInterfaceInGame_9
+  - first:
+      213: 5706387260325126147
+    second: UserInterfaceInGame_10
+  - first:
+      213: -8312118864483442019
+    second: UserInterfaceInGame_11
+  - first:
+      213: 1644647135750619467
+    second: UserInterfaceInGame_12
+  - first:
+      213: 5529105882754047623
+    second: UserInterfaceInGame_13
+  - first:
+      213: 8443555472502850332
+    second: UserInterfaceInGame_14
+  - first:
+      213: 7762499562139251431
+    second: UserInterfaceInGame_15
+  - first:
+      213: -5830291231021096908
+    second: UserInterfaceInGame_16
+  - first:
+      213: -255686976980482398
+    second: UserInterfaceInGame_17
+  - first:
+      213: -5392698791781340760
+    second: UserInterfaceInGame_18
+  - first:
+      213: -6609799778382354189
+    second: UserInterfaceInGame_19
+  - first:
+      213: 8565582768291053637
+    second: UserInterfaceInGame_20
+  - first:
+      213: 7666706105153433077
+    second: UserInterfaceInGame_21
+  - first:
+      213: -3722242989399792662
+    second: UserInterfaceInGame_22
+  - first:
+      213: -6348081134132843281
+    second: UserInterfaceInGame_23
+  - first:
+      213: 4367287283928282041
+    second: UserInterfaceInGame_24
+  - first:
+      213: 2728831989336324687
+    second: UserInterfaceInGame_25
+  - first:
+      213: -2994371048881547416
+    second: UserInterfaceInGame_26
+  - first:
+      213: -3806702356325221962
+    second: UserInterfaceInGame_27
+  - first:
+      213: -5861787605109464540
+    second: UserInterfaceInGame_28
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 1
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: iPhone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: UserInterfaceInGame_0
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 85
+        width: 22
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f56311ae260445b30800000000000000
+      internalID: 4275112739859412575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UserInterfaceInGame_1
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 85
+        width: 22
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4d69b36b1c239efa0800000000000000
+      internalID: -5771025639931144492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UserInterfaceInGame_2
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 85
+        width: 22
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cf5363893d1aeef40800000000000000
+      internalID: 5759718903617304060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UserInterfaceInGame_3
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 85
+        width: 22
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d8343da796860a950800000000000000
+      internalID: 6458276667890811789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UserInterfaceInGame_4
+      rect:
+        serializedVersion: 2
+        x: 93
+        y: 85
+        width: 22
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a002c9972898d65d0800000000000000
+      internalID: -3067644577690410998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UserInterfaceInGame_5
+      rect:
+        serializedVersion: 2
+        x: 116
+        y: 85
+        width: 22
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fc725eb4fdad6d2a0800000000000000
+      internalID: -6712937541963274289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UserInterfaceInGame_6
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 85
+        width: 22
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3631297d6828bc860800000000000000
+      internalID: 7551272715870671715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UserInterfaceInGame_7
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 85
+        width: 22
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 346fa49e1c78ffcd0800000000000000
+      internalID: -2522147999391746493
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UserInterfaceInGame_8
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 61
+        width: 22
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ca59eb1df7a25ec60800000000000000
+      internalID: 7846724654231098796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UserInterfaceInGame_9
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 61
+        width: 22
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e3623e78d2781e8a0800000000000000
+      internalID: -6277587775954672066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UserInterfaceInGame_10
+      rect:
+        serializedVersion: 2
+        x: 116
+        y: 61
+        width: 22
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3006e72caf8213f40800000000000000
+      internalID: 5706387260325126147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UserInterfaceInGame_11
+      rect:
+        serializedVersion: 2
+        x: 93
+        y: 61
+        width: 22
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d9224a7aeeb65ac80800000000000000
+      internalID: -8312118864483442019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UserInterfaceInGame_12
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 61
+        width: 22
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b4187433bd5f2d610800000000000000
+      internalID: 1644647135750619467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UserInterfaceInGame_13
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 61
+        width: 22
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 78ed31381845bbc40800000000000000
+      internalID: 5529105882754047623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UserInterfaceInGame_14
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 61
+        width: 22
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c1386d367f88d2570800000000000000
+      internalID: 8443555472502850332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UserInterfaceInGame_15
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 61
+        width: 22
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7e27f6a6930f9bb60800000000000000
+      internalID: 7762499562139251431
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UserInterfaceInGame_16
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 1
+        width: 20
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 430a9edf305a61fa0800000000000000
+      internalID: -5830291231021096908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UserInterfaceInGame_17
+      rect:
+        serializedVersion: 2
+        x: 170
+        y: 1
+        width: 20
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2a682639c0e937cf0800000000000000
+      internalID: -255686976980482398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UserInterfaceInGame_18
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 1
+        width: 39
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8a9e13745094925b0800000000000000
+      internalID: -5392698791781340760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UserInterfaceInGame_19
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 28
+        width: 27
+        height: 2
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3f8601d2f164544a0800000000000000
+      internalID: -6609799778382354189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UserInterfaceInGame_20
+      rect:
+        serializedVersion: 2
+        x: 134
+        y: 33
+        width: 29
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 540023635201fd670800000000000000
+      internalID: 8565582768291053637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UserInterfaceInGame_21
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 40
+        width: 54
+        height: 3
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5fd2dfa259c956a60800000000000000
+      internalID: 7666706105153433077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UserInterfaceInGame_22
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 45
+        width: 60
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ae32321f8bfe75cc0800000000000000
+      internalID: -3722242989399792662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UserInterfaceInGame_23
+      rect:
+        serializedVersion: 2
+        x: 53
+        y: 5
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fec27a297d517e7a0800000000000000
+      internalID: -6348081134132843281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UserInterfaceInGame_24
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1
+        width: 50
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9b330a655a8bb9c30800000000000000
+      internalID: 4367287283928282041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UserInterfaceInGame_25
+      rect:
+        serializedVersion: 2
+        x: 133
+        y: 45
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f4a3d108c32ced520800000000000000
+      internalID: 2728831989336324687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UserInterfaceInGame_26
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 45
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 86793b9556bd176d0800000000000000
+      internalID: -2994371048881547416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UserInterfaceInGame_27
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 45
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6b9b79d2060eb2bc0800000000000000
+      internalID: -3806702356325221962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UserInterfaceInGame_28
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 45
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 422a9a0fa3fb6aea0800000000000000
+      internalID: -5861787605109464540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      UserInterfaceInGame_0: 4275112739859412575
+      UserInterfaceInGame_1: -5771025639931144492
+      UserInterfaceInGame_10: 5706387260325126147
+      UserInterfaceInGame_11: -8312118864483442019
+      UserInterfaceInGame_12: 1644647135750619467
+      UserInterfaceInGame_13: 5529105882754047623
+      UserInterfaceInGame_14: 8443555472502850332
+      UserInterfaceInGame_15: 7762499562139251431
+      UserInterfaceInGame_16: -5830291231021096908
+      UserInterfaceInGame_17: -255686976980482398
+      UserInterfaceInGame_18: -5392698791781340760
+      UserInterfaceInGame_19: -6609799778382354189
+      UserInterfaceInGame_2: 5759718903617304060
+      UserInterfaceInGame_20: 8565582768291053637
+      UserInterfaceInGame_21: 7666706105153433077
+      UserInterfaceInGame_22: -3722242989399792662
+      UserInterfaceInGame_23: -6348081134132843281
+      UserInterfaceInGame_24: 4367287283928282041
+      UserInterfaceInGame_25: 2728831989336324687
+      UserInterfaceInGame_26: -2994371048881547416
+      UserInterfaceInGame_27: -3806702356325221962
+      UserInterfaceInGame_28: -5861787605109464540
+      UserInterfaceInGame_3: 6458276667890811789
+      UserInterfaceInGame_4: -3067644577690410998
+      UserInterfaceInGame_5: -6712937541963274289
+      UserInterfaceInGame_6: 7551272715870671715
+      UserInterfaceInGame_7: -2522147999391746493
+      UserInterfaceInGame_8: 7846724654231098796
+      UserInterfaceInGame_9: -6277587775954672066
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

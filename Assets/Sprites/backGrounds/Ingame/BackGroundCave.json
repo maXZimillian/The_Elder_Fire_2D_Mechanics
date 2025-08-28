@@ -1,0 +1,57 @@
+{ "frames": [
+   {
+    "filename": "Layer 1_0",
+    "frame": { "x": 0, "y": 0, "w": 384, "h": 400 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 384, "h": 400 },
+    "sourceSize": { "w": 384, "h": 400 },
+    "duration": 100
+   },
+   {
+    "filename": "Layer 2_0",
+    "frame": { "x": 0, "y": 400, "w": 384, "h": 400 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 384, "h": 400 },
+    "sourceSize": { "w": 384, "h": 400 },
+    "duration": 100
+   },
+   {
+    "filename": "Layer 3_0",
+    "frame": { "x": 0, "y": 800, "w": 384, "h": 400 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 384, "h": 400 },
+    "sourceSize": { "w": 384, "h": 400 },
+    "duration": 100
+   },
+   {
+    "filename": "Layer 4_0",
+    "frame": { "x": 0, "y": 1200, "w": 384, "h": 400 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 384, "h": 400 },
+    "sourceSize": { "w": 384, "h": 400 },
+    "duration": 100
+   }
+ ],
+ "meta": {
+  "app": "http://www.aseprite.org/",
+  "version": "1.2.21-dev",
+  "image": "BackGroundCave.png",
+  "format": "RGBA8888",
+  "size": { "w": 384, "h": 1600 },
+  "scale": "1",
+  "frameTags": [
+  ],
+  "layers": [
+   { "name": "Layer 1", "opacity": 255, "blendMode": "normal" },
+   { "name": "Layer 2", "opacity": 255, "blendMode": "normal" },
+   { "name": "Layer 3", "opacity": 255, "blendMode": "normal" },
+   { "name": "Layer 4", "opacity": 255, "blendMode": "normal" }
+  ],
+  "slices": [
+  ]
+ }
+}

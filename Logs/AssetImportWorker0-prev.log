@@ -1,0 +1,1970 @@
+Using pre-set license
+Built from '2022.3/staging' branch; Version is '2022.3.57f1 (9d8bd91adc0a) revision 10324953'; Using compiler version '192829333'; Build Type 'Release'
+OS: 'Windows 10  (10.0.19045) 64bit Professional' Language: 'ru' Physical Memory: 16115 MB
+BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1, IsPro: 1
+
+COMMAND LINE ARGUMENTS:
+C:\Soft\Unity\2022.3.57f1\Editor\Unity.exe
+-adb2
+-batchMode
+-noUpm
+-name
+AssetImportWorker0
+-projectPath
+C:/Projects/Unity/The Elder Fire Rework/The Elder Fire
+-logFile
+Logs/AssetImportWorker0.log
+-srvPort
+60123
+Successfully changed project path to: C:/Projects/Unity/The Elder Fire Rework/The Elder Fire
+C:/Projects/Unity/The Elder Fire Rework/The Elder Fire
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=33554432"
+    "memorysetup-bucket-allocator-block-count=8"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=33554432"
+    "memorysetup-profiler-bucket-allocator-block-count=8"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=16777216"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-temp-allocator-size-preload-manager=33554432"
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gfx=262144"
+Player connection [23172]  Target information:
+
+Player connection [23172]  * "[IP] 192.168.80.1 [Port] 0 [Flags] 2 [Guid] 4244592365 [EditorId] 4244592365 [Version] 1048832 [Id] WindowsEditor(7,HOME-PC) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [23172]  * "[IP] 192.168.49.1 [Port] 0 [Flags] 2 [Guid] 4244592365 [EditorId] 4244592365 [Version] 1048832 [Id] WindowsEditor(7,HOME-PC) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [23172]  * "[IP] 169.254.191.237 [Port] 0 [Flags] 2 [Guid] 4244592365 [EditorId] 4244592365 [Version] 1048832 [Id] WindowsEditor(7,HOME-PC) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [23172]  * "[IP] 192.168.100.2 [Port] 0 [Flags] 2 [Guid] 4244592365 [EditorId] 4244592365 [Version] 1048832 [Id] WindowsEditor(7,HOME-PC) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [23172] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [23172] Host joined alternative multi-casting on [225.0.0.222:34997]...
+Input System module state changed to: Initialized.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+Refreshing native plugins compatible for Editor in 7.85 ms, found 2 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Initialize engine version: 2022.3.57f1 (9d8bd91adc0a)
+[Subsystems] Discovering subsystems at path C:/Soft/Unity/2022.3.57f1/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path C:/Projects/Unity/The Elder Fire Rework/The Elder Fire/Assets
+GfxDevice: creating device client; threaded=0; jobified=0
+Direct3D:
+    Version:  Direct3D 11.0 [level 11.1]
+    Renderer: NVIDIA GeForce RTX 4050 Laptop GPU (ID=0x28a1)
+    Vendor:   NVIDIA
+    VRAM:     5921 MB
+    Driver:   32.0.15.7283
+Initialize mono
+Mono path[0] = 'C:/Soft/Unity/2022.3.57f1/Editor/Data/Managed'
+Mono path[1] = 'C:/Soft/Unity/2022.3.57f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
+Mono config path = 'C:/Soft/Unity/2022.3.57f1/Editor/Data/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56380
+Begin MonoManager ReloadAssembly
+Registering precompiled unity dll's ...
+Register platform support module: C:/Soft/Unity/2022.3.57f1/Editor/Data/PlaybackEngines/WebGLSupport/UnityEditor.WebGL.Extensions.dll
+Register platform support module: C:/Soft/Unity/2022.3.57f1/Editor/Data/PlaybackEngines/AndroidPlayer/UnityEditor.Android.Extensions.dll
+Register platform support module: C:/Soft/Unity/2022.3.57f1/Editor/Data/PlaybackEngines/iOSSupport/UnityEditor.iOS.Extensions.dll
+Register platform support module: C:/Soft/Unity/2022.3.57f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+Register platform support module: C:/Soft/Unity/2022.3.57f1/Editor/Data/PlaybackEngines/LinuxStandaloneSupport/UnityEditor.LinuxStandalone.Extensions.dll
+Registered in 0.011899 seconds.
+- Loaded All Assemblies, in  0.386 seconds
+Native extension for LinuxStandalone target not found
+Native extension for WindowsStandalone target not found
+[usbmuxd] Start listen thread
+[usbmuxd] Listen thread started
+Native extension for iOS target not found
+Native extension for Android target not found
+Android Extension - Scanning For ADB Devices 1237 ms
+Native extension for WebGL target not found
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  1.562 seconds
+Domain Reload Profiling: 1947ms
+	BeginReloadAssembly (113ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (0ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (1ms)
+	RebuildCommonClasses (34ms)
+	RebuildNativeTypeToScriptingClass (12ms)
+	initialDomainReloadingComplete (65ms)
+	LoadAllAssembliesAndSetupDomain (160ms)
+		LoadAssemblies (113ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (157ms)
+			TypeCache.Refresh (155ms)
+				TypeCache.ScanAssembly (142ms)
+			ScanForSourceGeneratedMonoScriptInfo (0ms)
+			ResolveRequiredComponents (1ms)
+	FinalizeReload (1563ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (1514ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (1336ms)
+			SetLoadedEditorAssemblies (4ms)
+			RefreshPlugins (0ms)
+			BeforeProcessingInitializeOnLoad (2ms)
+			ProcessInitializeOnLoadAttributes (124ms)
+			ProcessInitializeOnLoadMethodAttributes (48ms)
+			AfterProcessingInitializeOnLoad (0ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (0ms)
+========================================================================
+Worker process is ready to serve import requests
+Caller must complete domain reload
+0x00007ff6334e36ad (Unity) StackWalker::GetCurrentCallstack
+0x00007ff6334e8789 (Unity) StackWalker::ShowCallstack
+0x00007ff6344dc9e1 (Unity) GetStacktrace
+0x00007ff634b98dee (Unity) DebugStringToFile
+0x00007ff634b98b2a (Unity) AssertImplementation
+0x00007ff63437996c (Unity) Internal_ADB_WorkerOnly_DomainReload
+0x00007ff634861884 (Unity) WorkerDomainReloadV2
+0x00007ff6348824af (Unity) <lambda_943be6b2c5671afd01d59371cf3ef730>::operator()
+0x00007ff6348be2c2 (Unity) asio::detail::completion_handler<core::mutable_function<void __cdecl(void)>,asio::io_context::basic_executor_type<std::allocator<void>,0> >::do_complete
+0x00007ff6348aa26e (Unity) asio::detail::win_iocp_io_context::do_one
+0x00007ff6348abe9e (Unity) asio::detail::win_iocp_io_context::run
+0x00007ff6348bc66c (Unity) IOService::Run
+0x00007ff63488facf (Unity) AssetImportWorkerClient::Run
+0x00007ff63485b437 (Unity) RunAssetImportWorkerClientV2
+0x00007ff63485b4bb (Unity) RunAssetImporterV2
+0x00007ff63405247e (Unity) Application::InitializeProject
+0x00007ff6344e7685 (Unity) WinMain
+0x00007ff6358b23fe (Unity) __scrt_common_main_seh
+0x00007ffce8797344 (KERNEL32) BaseThreadInitThunk
+0x00007ffce97e26b1 (ntdll) RtlUserThreadStart
+
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  0.620 seconds
+Native extension for LinuxStandalone target not found
+Native extension for WindowsStandalone target not found
+Native extension for iOS target not found
+Native extension for Android target not found
+Native extension for WebGL target not found
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.713 seconds
+Domain Reload Profiling: 1329ms
+	BeginReloadAssembly (139ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (6ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (20ms)
+	RebuildCommonClasses (34ms)
+	RebuildNativeTypeToScriptingClass (12ms)
+	initialDomainReloadingComplete (43ms)
+	LoadAllAssembliesAndSetupDomain (389ms)
+		LoadAssemblies (305ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (161ms)
+			TypeCache.Refresh (132ms)
+				TypeCache.ScanAssembly (116ms)
+			ScanForSourceGeneratedMonoScriptInfo (19ms)
+			ResolveRequiredComponents (9ms)
+	FinalizeReload (713ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (560ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (37ms)
+			SetLoadedEditorAssemblies (5ms)
+			RefreshPlugins (0ms)
+			BeforeProcessingInitializeOnLoad (72ms)
+			ProcessInitializeOnLoadAttributes (351ms)
+			ProcessInitializeOnLoadMethodAttributes (89ms)
+			AfterProcessingInitializeOnLoad (6ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (6ms)
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.04 seconds
+Refreshing native plugins compatible for Editor in 4.13 ms, found 2 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 3164 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 22 unused Assets / (381.5 KB). Loaded Objects now: 3635.
+Memory consumption went from 161.8 MB to 161.5 MB.
+Total: 3.700600 ms (FindLiveObjects: 0.260600 ms CreateObjectMapping: 0.106100 ms MarkObjects: 3.167400 ms  DeleteObjects: 0.165500 ms)
+
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:SearchIndexIgnoredProperties: e643bd26f0fe6173181afceb89e7c659 -> 
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:AudioImporter_EditorPlatform: d09bf68614088b80899f8185d706f6e7 -> 
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:CustomObjectIndexerAttribute: 72b91833f83ae208fae7752999fa3104 -> 
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+========================================================================
+Received Prepare
+Caller must complete domain reload
+0x00007ff6334e36ad (Unity) StackWalker::GetCurrentCallstack
+0x00007ff6334e8789 (Unity) StackWalker::ShowCallstack
+0x00007ff6344dc9e1 (Unity) GetStacktrace
+0x00007ff634b98dee (Unity) DebugStringToFile
+0x00007ff634b98b2a (Unity) AssertImplementation
+0x00007ff63437996c (Unity) Internal_ADB_WorkerOnly_DomainReload
+0x00007ff634861884 (Unity) WorkerDomainReloadV2
+0x00007ff634882a95 (Unity) <lambda_b37b41f03089e3cb3f55061bbc93253d>::operator()
+0x00007ff6348be2c2 (Unity) asio::detail::completion_handler<core::mutable_function<void __cdecl(void)>,asio::io_context::basic_executor_type<std::allocator<void>,0> >::do_complete
+0x00007ff6348aa26e (Unity) asio::detail::win_iocp_io_context::do_one
+0x00007ff6348abed4 (Unity) asio::detail::win_iocp_io_context::run
+0x00007ff6348bc66c (Unity) IOService::Run
+0x00007ff63488facf (Unity) AssetImportWorkerClient::Run
+0x00007ff63485b437 (Unity) RunAssetImportWorkerClientV2
+0x00007ff63485b4bb (Unity) RunAssetImporterV2
+0x00007ff63405247e (Unity) Application::InitializeProject
+0x00007ff6344e7685 (Unity) WinMain
+0x00007ff6358b23fe (Unity) __scrt_common_main_seh
+0x00007ffce8797344 (KERNEL32) BaseThreadInitThunk
+0x00007ffce97e26b1 (ntdll) RtlUserThreadStart
+
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  0.622 seconds
+Native extension for LinuxStandalone target not found
+Native extension for WindowsStandalone target not found
+Native extension for iOS target not found
+Native extension for Android target not found
+Native extension for WebGL target not found
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  1.123 seconds
+Domain Reload Profiling: 1742ms
+	BeginReloadAssembly (325ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (6ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (30ms)
+	RebuildCommonClasses (33ms)
+	RebuildNativeTypeToScriptingClass (12ms)
+	initialDomainReloadingComplete (29ms)
+	LoadAllAssembliesAndSetupDomain (220ms)
+		LoadAssemblies (282ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (17ms)
+			TypeCache.Refresh (6ms)
+				TypeCache.ScanAssembly (0ms)
+			ScanForSourceGeneratedMonoScriptInfo (0ms)
+			ResolveRequiredComponents (10ms)
+	FinalizeReload (1123ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (594ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (40ms)
+			SetLoadedEditorAssemblies (5ms)
+			RefreshPlugins (0ms)
+			BeforeProcessingInitializeOnLoad (78ms)
+			ProcessInitializeOnLoadAttributes (375ms)
+			ProcessInitializeOnLoadMethodAttributes (87ms)
+			AfterProcessingInitializeOnLoad (8ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (9ms)
+Refreshing native plugins compatible for Editor in 5.83 ms, found 2 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 3019 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 14 unused Assets / (351.8 KB). Loaded Objects now: 3639.
+Memory consumption went from 137.0 MB to 136.7 MB.
+Total: 3.644600 ms (FindLiveObjects: 0.256700 ms CreateObjectMapping: 0.105800 ms MarkObjects: 3.181600 ms  DeleteObjects: 0.099200 ms)
+
+Prepare: number of updated asset objects reloaded= 6
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:SearchIndexIgnoredProperties: e643bd26f0fe6173181afceb89e7c659 -> 
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:AudioImporter_EditorPlatform: d09bf68614088b80899f8185d706f6e7 -> 
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:CustomObjectIndexerAttribute: 72b91833f83ae208fae7752999fa3104 -> 
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+========================================================================
+Received Import Request.
+  Time since last request: 2791902.105600 seconds.
+  path: Assets/UniversalRenderPipelineAsset.asset
+  artifactKey: Guid(aeaf9dde2cf6c1845a7a5f24435647fc) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/UniversalRenderPipelineAsset.asset using Guid(aeaf9dde2cf6c1845a7a5f24435647fc) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: 'd126d4e1d52b18dbe6e442d30367b60e') in 0.017037 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Prepare
+Caller must complete domain reload
+0x00007ff6334e36ad (Unity) StackWalker::GetCurrentCallstack
+0x00007ff6334e8789 (Unity) StackWalker::ShowCallstack
+0x00007ff6344dc9e1 (Unity) GetStacktrace
+0x00007ff634b98dee (Unity) DebugStringToFile
+0x00007ff634b98b2a (Unity) AssertImplementation
+0x00007ff63437996c (Unity) Internal_ADB_WorkerOnly_DomainReload
+0x00007ff634861884 (Unity) WorkerDomainReloadV2
+0x00007ff634882a95 (Unity) <lambda_b37b41f03089e3cb3f55061bbc93253d>::operator()
+0x00007ff6348be2c2 (Unity) asio::detail::completion_handler<core::mutable_function<void __cdecl(void)>,asio::io_context::basic_executor_type<std::allocator<void>,0> >::do_complete
+0x00007ff6348aa26e (Unity) asio::detail::win_iocp_io_context::do_one
+0x00007ff6348abed4 (Unity) asio::detail::win_iocp_io_context::run
+0x00007ff6348bc66c (Unity) IOService::Run
+0x00007ff63488facf (Unity) AssetImportWorkerClient::Run
+0x00007ff63485b437 (Unity) RunAssetImportWorkerClientV2
+0x00007ff63485b4bb (Unity) RunAssetImporterV2
+0x00007ff63405247e (Unity) Application::InitializeProject
+0x00007ff6344e7685 (Unity) WinMain
+0x00007ff6358b23fe (Unity) __scrt_common_main_seh
+0x00007ffce8797344 (KERNEL32) BaseThreadInitThunk
+0x00007ffce97e26b1 (ntdll) RtlUserThreadStart
+
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  0.632 seconds
+Native extension for LinuxStandalone target not found
+Native extension for WindowsStandalone target not found
+Native extension for iOS target not found
+Native extension for Android target not found
+Native extension for WebGL target not found
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  1.145 seconds
+Domain Reload Profiling: 1775ms
+	BeginReloadAssembly (333ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (6ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (28ms)
+	RebuildCommonClasses (33ms)
+	RebuildNativeTypeToScriptingClass (13ms)
+	initialDomainReloadingComplete (29ms)
+	LoadAllAssembliesAndSetupDomain (221ms)
+		LoadAssemblies (289ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (16ms)
+			TypeCache.Refresh (6ms)
+				TypeCache.ScanAssembly (0ms)
+			ScanForSourceGeneratedMonoScriptInfo (0ms)
+			ResolveRequiredComponents (9ms)
+	FinalizeReload (1146ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (613ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (42ms)
+			SetLoadedEditorAssemblies (5ms)
+			RefreshPlugins (0ms)
+			BeforeProcessingInitializeOnLoad (84ms)
+			ProcessInitializeOnLoadAttributes (388ms)
+			ProcessInitializeOnLoadMethodAttributes (87ms)
+			AfterProcessingInitializeOnLoad (7ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (9ms)
+Refreshing native plugins compatible for Editor in 4.84 ms, found 2 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 3019 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 14 unused Assets / (351.7 KB). Loaded Objects now: 3646.
+Memory consumption went from 137.0 MB to 136.7 MB.
+Total: 3.335400 ms (FindLiveObjects: 0.257800 ms CreateObjectMapping: 0.102700 ms MarkObjects: 2.882500 ms  DeleteObjects: 0.091200 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:SearchIndexIgnoredProperties: e643bd26f0fe6173181afceb89e7c659 -> 
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:AudioImporter_EditorPlatform: d09bf68614088b80899f8185d706f6e7 -> 
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:CustomObjectIndexerAttribute: 72b91833f83ae208fae7752999fa3104 -> 
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+========================================================================
+Received Import Request.
+  Time since last request: 95.328523 seconds.
+  path: Assets/Tiles
+  artifactKey: Guid(0e9cca28a60758c498fb6d019bb79888) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Tiles using Guid(0e9cca28a60758c498fb6d019bb79888) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: 'e76b8f83bd35bfbe76628e853abafce2') in 0.004351 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time since last request: 1.541785 seconds.
+  path: Assets/Tiles/GroundColliderTiles
+  artifactKey: Guid(309aa336b6d7bb049b2674d63dd05164) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Tiles/GroundColliderTiles using Guid(309aa336b6d7bb049b2674d63dd05164) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: 'bb57dbad640490ed9ca8de0ff52cfcd4') in 0.000522 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time since last request: 0.600379 seconds.
+  path: Assets/Tiles/GroundColliderTiles/Colliders_0.asset
+  artifactKey: Guid(d8e832154e4fe234996b3f7f37773a2c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Tiles/GroundColliderTiles/Colliders_0.asset using Guid(d8e832154e4fe234996b3f7f37773a2c) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '6bce26e4bdb95e32b57fc94b557d45fd') in 0.034812 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000399 seconds.
+  path: Assets/Tiles/GroundColliderTiles/Layer 1_68.asset
+  artifactKey: Guid(821c0e1c968c83a4aa67939cf78bf2a1) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Tiles/GroundColliderTiles/Layer 1_68.asset using Guid(821c0e1c968c83a4aa67939cf78bf2a1) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '8f8d3141cfdf39bc3c63a9a646ca269b') in 0.002192 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000015 seconds.
+  path: Assets/Tiles/GroundColliderTiles/Layer 1_95.asset
+  artifactKey: Guid(6777ffc93343ec64c80d81694801be0d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Tiles/GroundColliderTiles/Layer 1_95.asset using Guid(6777ffc93343ec64c80d81694801be0d) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '2918e20918c9e12584d75916d276fb7c') in 0.002047 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000016 seconds.
+  path: Assets/Tiles/GroundColliderTiles/Layer 1_33.asset
+  artifactKey: Guid(13e7886851395ed479cfcec5dc1e8024) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Tiles/GroundColliderTiles/Layer 1_33.asset using Guid(13e7886851395ed479cfcec5dc1e8024) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '01747db14b2d299277401629fe8c5df9') in 0.001936 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000015 seconds.
+  path: Assets/Tiles/GroundColliderTiles/Layer 1_71.asset
+  artifactKey: Guid(032ebef874fd0af4abdc7802a8763496) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Tiles/GroundColliderTiles/Layer 1_71.asset using Guid(032ebef874fd0af4abdc7802a8763496) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '7fd07a55b4cbb176a2cb5f04cd4cbbf7') in 0.002608 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000014 seconds.
+  path: Assets/Tiles/GroundColliderTiles/Layer 1_1.asset
+  artifactKey: Guid(b96d851bfa58d18428e85b5864831a66) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Tiles/GroundColliderTiles/Layer 1_1.asset using Guid(b96d851bfa58d18428e85b5864831a66) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '52efb1cb11bc3d6f468d0fd23818123b') in 0.001855 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000014 seconds.
+  path: Assets/Tiles/GroundColliderTiles/Layer 1_115.asset
+  artifactKey: Guid(08701e4a83c4a3748ab6870cd5bedbc5) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Tiles/GroundColliderTiles/Layer 1_115.asset using Guid(08701e4a83c4a3748ab6870cd5bedbc5) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: 'ccbc4372bfb01f3eb2ab23816a6de233') in 0.002104 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000015 seconds.
+  path: Assets/Tiles/GroundColliderTiles/Layer 1_11.asset
+  artifactKey: Guid(d3b4e5c0053249c45a22db7867becdb3) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Tiles/GroundColliderTiles/Layer 1_11.asset using Guid(d3b4e5c0053249c45a22db7867becdb3) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '23c3bac5806486912557c474eeb1f43f') in 0.001821 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000015 seconds.
+  path: Assets/Tiles/GroundColliderTiles/Layer 1_15.asset
+  artifactKey: Guid(cfde85bbe40f9df4b9d9e20e7b1ffe06) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Tiles/GroundColliderTiles/Layer 1_15.asset using Guid(cfde85bbe40f9df4b9d9e20e7b1ffe06) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: 'd64274e5ed474ed3d8060a137bf0050d') in 0.001878 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000015 seconds.
+  path: Assets/Tiles/GroundColliderTiles/Layer 1_110.asset
+  artifactKey: Guid(98cf6599e9d545644a3492154e99f5a4) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Tiles/GroundColliderTiles/Layer 1_110.asset using Guid(98cf6599e9d545644a3492154e99f5a4) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: 'b632b742a9de0de3df306183d76f08e5') in 0.001781 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000014 seconds.
+  path: Assets/Tiles/GroundColliderTiles/Layer 1_27.asset
+  artifactKey: Guid(5c5dd983f51fc044d8a547e718bf1e74) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Tiles/GroundColliderTiles/Layer 1_27.asset using Guid(5c5dd983f51fc044d8a547e718bf1e74) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '20a644d2854cca465741fade6c6d6bd8') in 0.001789 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000014 seconds.
+  path: Assets/Tiles/GroundColliderTiles/Layer 1_69.asset
+  artifactKey: Guid(19d118f42abd01a4592929d3b62fb8e7) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Tiles/GroundColliderTiles/Layer 1_69.asset using Guid(19d118f42abd01a4592929d3b62fb8e7) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: 'a0896798ce3c0977c8e3985a8bc1e339') in 0.001764 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000013 seconds.
+  path: Assets/Tiles/GroundColliderTiles/Layer 1_77.asset
+  artifactKey: Guid(2aa436922bd4d564a86378d0615440bb) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Tiles/GroundColliderTiles/Layer 1_77.asset using Guid(2aa436922bd4d564a86378d0615440bb) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: 'c23e2ce4dfba80907e46a1316627d9fa') in 0.001851 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000014 seconds.
+  path: Assets/Tiles/GroundColliderTiles/Layer 1_107.asset
+  artifactKey: Guid(f32c38403fb21fa488af8aca61526093) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Tiles/GroundColliderTiles/Layer 1_107.asset using Guid(f32c38403fb21fa488af8aca61526093) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '849c9e7f40e6682e61d778bd182bc70d') in 0.002148 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000014 seconds.
+  path: Assets/Tiles/GroundColliderTiles/Layer 1_54.asset
+  artifactKey: Guid(6fd0e2f2445f3804eb6240a5bc5e359a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Tiles/GroundColliderTiles/Layer 1_54.asset using Guid(6fd0e2f2445f3804eb6240a5bc5e359a) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '5341ea5f2264f8ef889aa1a4bde3fa79') in 0.001881 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000016 seconds.
+  path: Assets/Tiles/GroundColliderTiles/Layer 1_58.asset
+  artifactKey: Guid(13e93a17d94afc14ba886675ea9a644c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Tiles/GroundColliderTiles/Layer 1_58.asset using Guid(13e93a17d94afc14ba886675ea9a644c) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '01665dd5d7455628dda378063129300e') in 0.001841 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000065 seconds.
+  path: Assets/Tiles/GroundColliderTiles/Layer 1_106.asset
+  artifactKey: Guid(d3f7486ffb5180c45b2dbf3f86af09b5) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Tiles/GroundColliderTiles/Layer 1_106.asset using Guid(d3f7486ffb5180c45b2dbf3f86af09b5) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '911a57641e2c21be2d71412b4f3bbce5') in 0.002061 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000156 seconds.
+  path: Assets/Tiles/GroundColliderTiles/Layer 1_122.asset
+  artifactKey: Guid(6d6cda0adf1263c4da5599009e6e0f9f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Tiles/GroundColliderTiles/Layer 1_122.asset using Guid(6d6cda0adf1263c4da5599009e6e0f9f) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '215465912a36e8f225602829ce0231c9') in 0.001989 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000015 seconds.
+  path: Assets/Tiles/GroundColliderTiles/Layer 1_86.asset
+  artifactKey: Guid(26d565a1d95514947bb77f00fdcbdb6e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Tiles/GroundColliderTiles/Layer 1_86.asset using Guid(26d565a1d95514947bb77f00fdcbdb6e) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: 'b35764bcef0255d51499dc8d47bcc404') in 0.002503 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000012 seconds.
+  path: Assets/Tiles/GroundColliderTiles/Layer 1_96.asset
+  artifactKey: Guid(5cb2fbe0b2958374d9da3eccdcac3e33) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Tiles/GroundColliderTiles/Layer 1_96.asset using Guid(5cb2fbe0b2958374d9da3eccdcac3e33) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '245593a83a0752efeb2714b8296c1cd8') in 0.002717 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000016 seconds.
+  path: Assets/Tiles/GroundColliderTiles/Layer 1_7.asset
+  artifactKey: Guid(8fa9beafe21dc8547b65fd286969a442) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Tiles/GroundColliderTiles/Layer 1_7.asset using Guid(8fa9beafe21dc8547b65fd286969a442) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '6d503f8a38486b55e49c47a6b046183f') in 0.001750 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Assets/Tiles/GroundColliderTiles/Layer 1_72.asset
+  artifactKey: Guid(80f267feb707a304db0c0791c69fb033) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Tiles/GroundColliderTiles/Layer 1_72.asset using Guid(80f267feb707a304db0c0791c69fb033) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: 'f822418c326604da41cec173d044c260') in 0.001754 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000013 seconds.
+  path: Assets/Tiles/GroundColliderTiles/Layer 1_74.asset
+  artifactKey: Guid(13e26a248db85ad4ab85dacfbc72feb3) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Tiles/GroundColliderTiles/Layer 1_74.asset using Guid(13e26a248db85ad4ab85dacfbc72feb3) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: 'fef9494d204670ef8bb41e15434164bc') in 0.001965 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Assets/Tiles/GroundColliderTiles/Layer 1_63.asset
+  artifactKey: Guid(4704af5b06722354b973031e56afd96f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Tiles/GroundColliderTiles/Layer 1_63.asset using Guid(4704af5b06722354b973031e56afd96f) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '7271522aa52cda18978959977e6b516e') in 0.001758 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000013 seconds.
+  path: Assets/Tiles/GroundColliderTiles/Layer 1_120.asset
+  artifactKey: Guid(9396f84c2fa39b7468b8e389d471d85f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Tiles/GroundColliderTiles/Layer 1_120.asset using Guid(9396f84c2fa39b7468b8e389d471d85f) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: 'ae384f74d12e93513c72e91cfc324912') in 0.002067 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000014 seconds.
+  path: Assets/Tiles/GroundColliderTiles/Layer 1_80.asset
+  artifactKey: Guid(80a388d52a8bbc24ca80cc9183462c74) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Tiles/GroundColliderTiles/Layer 1_80.asset using Guid(80a388d52a8bbc24ca80cc9183462c74) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '25445a1e07f26b1f5baaf1fadb2393d2') in 0.001837 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000013 seconds.
+  path: Assets/Tiles/GroundColliderTiles/Layer 1_32.asset
+  artifactKey: Guid(598c5bd673935b94397ec74e22b1ecdf) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Tiles/GroundColliderTiles/Layer 1_32.asset using Guid(598c5bd673935b94397ec74e22b1ecdf) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: 'ae2d4b09b1fd520f220391b247d9f632') in 0.001901 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000013 seconds.
+  path: Assets/Tiles/GroundColliderTiles/Layer 1_14.asset
+  artifactKey: Guid(a3569405613b2374280179af935b340a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Tiles/GroundColliderTiles/Layer 1_14.asset using Guid(a3569405613b2374280179af935b340a) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: 'b64526565714c39b7599c776f5a024ad') in 0.001809 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000013 seconds.
+  path: Assets/Tiles/GroundColliderTiles/Layer 1_79.asset
+  artifactKey: Guid(2c503731f30232e4e807d2787a288155) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Tiles/GroundColliderTiles/Layer 1_79.asset using Guid(2c503731f30232e4e807d2787a288155) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: 'bc53779d42dbd4bd192ba16b48fd9351') in 0.001880 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000013 seconds.
+  path: Assets/Tiles/GroundColliderTiles/Layer 1_8.asset
+  artifactKey: Guid(ffa7eed6cc5d34748a13d62f6695b88b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Tiles/GroundColliderTiles/Layer 1_8.asset using Guid(ffa7eed6cc5d34748a13d62f6695b88b) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '63bd2f4b3633ef50b2ae1549a584c19e') in 0.001795 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000015 seconds.
+  path: Assets/Tiles/GroundColliderTiles/Layer 1_105.asset
+  artifactKey: Guid(ea036043aa8c76c459708cf9106e6d21) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Tiles/GroundColliderTiles/Layer 1_105.asset using Guid(ea036043aa8c76c459708cf9106e6d21) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '71080018587f2c615ca0d5c177333757') in 0.001945 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Assets/Tiles/GroundColliderTiles/Layer 1_9.asset
+  artifactKey: Guid(69ba5afec534573498d77b3bda3e502d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Tiles/GroundColliderTiles/Layer 1_9.asset using Guid(69ba5afec534573498d77b3bda3e502d) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: 'd4aed39b43693e3992e83f3b34f00c5c') in 0.002169 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000361 seconds.
+  path: Assets/Tiles/GroundColliderTiles/Layer 1_66.asset
+  artifactKey: Guid(732ab19bfdb7b6a4bb1a7a8af72ce653) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Tiles/GroundColliderTiles/Layer 1_66.asset using Guid(732ab19bfdb7b6a4bb1a7a8af72ce653) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: 'a9216ee606615ca02fba214b282ee44d') in 0.001920 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000016 seconds.
+  path: Assets/Tiles/GroundColliderTiles/Layer 1_100.asset
+  artifactKey: Guid(f91df2b81ce66a543857f3f3c7b67bb3) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Tiles/GroundColliderTiles/Layer 1_100.asset using Guid(f91df2b81ce66a543857f3f3c7b67bb3) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '7879711ae6b6509f9ffdb9c735102115') in 0.002015 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000016 seconds.
+  path: Assets/Tiles/GroundColliderTiles/Layer 1_10.asset
+  artifactKey: Guid(f95acfe49c657cb4d90a5ca59d8e4ca7) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Tiles/GroundColliderTiles/Layer 1_10.asset using Guid(f95acfe49c657cb4d90a5ca59d8e4ca7) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '1200cf649c884c1ca3fad2797a7f3c9c') in 0.002245 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000015 seconds.
+  path: Assets/Tiles/GroundColliderTiles/Layer 1_85.asset
+  artifactKey: Guid(442b09696e533ef40998d72ccacedb66) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Tiles/GroundColliderTiles/Layer 1_85.asset using Guid(442b09696e533ef40998d72ccacedb66) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: 'd0d8e71a5cb2ecc52e7a91b706d623d6') in 0.002262 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000020 seconds.
+  path: Assets/Tiles/GroundColliderTiles/Layer 1_64.asset
+  artifactKey: Guid(565ca5f0596c8da4ba6d37ea095b4fb9) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Tiles/GroundColliderTiles/Layer 1_64.asset using Guid(565ca5f0596c8da4ba6d37ea095b4fb9) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '285bf07ea2633b45338d8a3044505420') in 0.002051 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000024 seconds.
+  path: Assets/Tiles/GroundColliderTiles/Layer 1_99.asset
+  artifactKey: Guid(52c8c150448b9c54d8b17afb171dcfa1) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Tiles/GroundColliderTiles/Layer 1_99.asset using Guid(52c8c150448b9c54d8b17afb171dcfa1) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: 'f1b9dd25dd2caffcb953ad2364868f43') in 0.001999 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000016 seconds.
+  path: Assets/Tiles/GroundColliderTiles/Layer 1_51.asset
+  artifactKey: Guid(43b22f3b0f2d135488030b4de96beb0a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Tiles/GroundColliderTiles/Layer 1_51.asset using Guid(43b22f3b0f2d135488030b4de96beb0a) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '3df38a57241340830fdf9f635bb0a313') in 0.002326 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000015 seconds.
+  path: Assets/Tiles/GroundColliderTiles/Layer 1_104.asset
+  artifactKey: Guid(20785ac12350fbd4f832b32734038620) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Tiles/GroundColliderTiles/Layer 1_104.asset using Guid(20785ac12350fbd4f832b32734038620) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '1b8fe08a8f141fd56d06330a8323c450') in 0.001874 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000014 seconds.
+  path: Assets/Tiles/GroundColliderTiles/Layer 1_65.asset
+  artifactKey: Guid(846e3ac359f81a344b4b3b480041e084) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Tiles/GroundColliderTiles/Layer 1_65.asset using Guid(846e3ac359f81a344b4b3b480041e084) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '24117196a2dfd728c2fa0ba34e1af8e6') in 0.002011 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000035 seconds.
+  path: Assets/Tiles/GroundColliderTiles/Layer 1_112.asset
+  artifactKey: Guid(3585d27c9ba3ba04083052e0deabde6b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Tiles/GroundColliderTiles/Layer 1_112.asset using Guid(3585d27c9ba3ba04083052e0deabde6b) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: 'a03b29e0590c1888a19f4101345e5032') in 0.002249 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000015 seconds.
+  path: Assets/Tiles/GroundColliderTiles/Layer 1_6.asset
+  artifactKey: Guid(773e586e5814a6042a6e0ab144608244) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Tiles/GroundColliderTiles/Layer 1_6.asset using Guid(773e586e5814a6042a6e0ab144608244) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: 'ff4ef369bd59cf1fcb26d2b81384d22a') in 0.001919 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 2.777508 seconds.
+  path: Assets/Tiles/GroundTiles
+  artifactKey: Guid(4177bf80b9cc4b4489b724e95fcfa7d8) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Tiles/GroundTiles using Guid(4177bf80b9cc4b4489b724e95fcfa7d8) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: 'abfe13a9a261d6285bb16f1ab5d09c80') in 0.000557 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time since last request: 0.069167 seconds.
+  path: Assets/Tiles/GroundTiles/GroundModern_0.asset
+  artifactKey: Guid(2c4d272082fa66f49bc372d461660d90) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Tiles/GroundTiles/GroundModern_0.asset using Guid(2c4d272082fa66f49bc372d461660d90) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '7ce2a42eed5eb2ceafb170e0572beac7') in 0.079857 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 4
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/Tiles/GroundTiles/GroundModern_36.asset
+  artifactKey: Guid(9c3722e71424c65498d6f858fea819fc) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Tiles/GroundTiles/GroundModern_36.asset using Guid(9c3722e71424c65498d6f858fea819fc) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: 'c68224c3cbfd3908c790bbd0bc5c7b55') in 0.009298 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 4
+========================================================================
+Received Import Request.
+  Time since last request: 0.000016 seconds.
+  path: Assets/Tiles/GroundTiles/GroundModern_17.asset
+  artifactKey: Guid(89aaa1af114fc1d459c2f5442495bf8e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Tiles/GroundTiles/GroundModern_17.asset using Guid(89aaa1af114fc1d459c2f5442495bf8e) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: 'a55dffc3c529bf4fee9090d9c23ce714') in 0.008029 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 4
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Assets/Tiles/GroundTiles/GroundModern_56.asset
+  artifactKey: Guid(89f0efeac0cf6914c86fcc2c40a98778) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Tiles/GroundTiles/GroundModern_56.asset using Guid(89f0efeac0cf6914c86fcc2c40a98778) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '85b8252f82cac80c011eec8b8c893056') in 0.008309 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 4
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/Tiles/GroundTiles/GroundModern_48.asset
+  artifactKey: Guid(dde5952feac393a4eab8fa77d80b63f4) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Tiles/GroundTiles/GroundModern_48.asset using Guid(dde5952feac393a4eab8fa77d80b63f4) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '1d704a611918361199d95f9fdf5f02de') in 0.007770 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 4
+========================================================================
+Received Import Request.
+  Time since last request: 0.000031 seconds.
+  path: Assets/Tiles/GroundTiles/GroundPreset_12.asset
+  artifactKey: Guid(4aec0cceaa1c72e4b99b74edaaa4a4f9) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Tiles/GroundTiles/GroundPreset_12.asset using Guid(4aec0cceaa1c72e4b99b74edaaa4a4f9) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: 'b9af7cc1f6b27149c2eb4313bfa6888e') in 0.007771 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 4
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Assets/Tiles/GroundTiles/GroundModern_40.asset
+  artifactKey: Guid(f70a080db25d19443a6184371e1d9a97) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Tiles/GroundTiles/GroundModern_40.asset using Guid(f70a080db25d19443a6184371e1d9a97) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: 'c15dbdb77242ff7fba7adea4eab9ded9') in 0.008078 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 4
+========================================================================
+Received Import Request.
+  Time since last request: 0.000016 seconds.
+  path: Assets/Tiles/GroundTiles/GroundModern_38.asset
+  artifactKey: Guid(037488a658699514789c3e93ce8c1e18) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Tiles/GroundTiles/GroundModern_38.asset using Guid(037488a658699514789c3e93ce8c1e18) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '6235cb21fda34efeaff35b1c5958f901') in 0.008542 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 4
+========================================================================
+Received Import Request.
+  Time since last request: 0.000016 seconds.
+  path: Assets/Tiles/GroundTiles/GroundModern_49.asset
+  artifactKey: Guid(0d90e17553e5c8a419c18e088cf29679) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Tiles/GroundTiles/GroundModern_49.asset using Guid(0d90e17553e5c8a419c18e088cf29679) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '0d89dd77d6469a6b45c2cf2edf2e9d9c') in 0.006846 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 4
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Assets/Tiles/GroundTiles/GroundModern_31.asset
+  artifactKey: Guid(642696a79efa39d4d8a86e710059a659) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Tiles/GroundTiles/GroundModern_31.asset using Guid(642696a79efa39d4d8a86e710059a659) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: 'f911c943f01abb66133ba1806290dea8') in 0.007418 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 4
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Assets/Tiles/GroundTiles/GroundModern_119.asset
+  artifactKey: Guid(92bed9761e6babd4ebf01e4e2265192c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Tiles/GroundTiles/GroundModern_119.asset using Guid(92bed9761e6babd4ebf01e4e2265192c) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: 'a84b7ba76e687412515c4a58bab2fd42') in 0.007140 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 4
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Assets/Tiles/GroundTiles/GroundModern_23.asset
+  artifactKey: Guid(2b5298e3a6552f243bf7695abd806da5) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Tiles/GroundTiles/GroundModern_23.asset using Guid(2b5298e3a6552f243bf7695abd806da5) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '303e758f1bceeca9677f95f786e2aa6b') in 0.008940 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 4
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/Tiles/GroundTiles/GroundModern_103.asset
+  artifactKey: Guid(e0437f56e96c8824da7e4f05e2362005) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Tiles/GroundTiles/GroundModern_103.asset using Guid(e0437f56e96c8824da7e4f05e2362005) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '1be701ef1e5b53b33c8f57fb96f4eabe') in 0.008175 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 4
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/Tiles/GroundTiles/GroundModern_33.asset
+  artifactKey: Guid(066b8a45b283beb4e8af09e064034522) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Tiles/GroundTiles/GroundModern_33.asset using Guid(066b8a45b283beb4e8af09e064034522) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: 'e99345953b4ed225b0444c92296caf03') in 0.008238 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 4
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/Tiles/GroundTiles/GroundModern_19.asset
+  artifactKey: Guid(af0b2e6ebb5c3404baa282afb0d9495d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Tiles/GroundTiles/GroundModern_19.asset using Guid(af0b2e6ebb5c3404baa282afb0d9495d) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '6ee81a919f28af3da8a530e6f8b932c3') in 0.008147 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 4
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Assets/Tiles/GroundTiles/GroundModern_82.asset
+  artifactKey: Guid(1f6479c0c3d924649b59bf62138f7335) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Tiles/GroundTiles/GroundModern_82.asset using Guid(1f6479c0c3d924649b59bf62138f7335) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '1f108f991128731d94350763e5890de4') in 0.007784 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 4
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/Tiles/GroundTiles/GroundPreset_9.asset
+  artifactKey: Guid(2812bf38f7786b34fad6a7a8a966d689) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Tiles/GroundTiles/GroundPreset_9.asset using Guid(2812bf38f7786b34fad6a7a8a966d689) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: 'b6882db684e09f9a8ac6c3cabfac5fbb') in 0.007374 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 4
+========================================================================
+Received Import Request.
+  Time since last request: 0.000016 seconds.
+  path: Assets/Tiles/GroundTiles/GroundModern_10.asset
+  artifactKey: Guid(e16a1e41669c8d741b504edc4195f055) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Tiles/GroundTiles/GroundModern_10.asset using Guid(e16a1e41669c8d741b504edc4195f055) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '9f1ad99a9f8d47a0dfdf4a933b91e828') in 0.006675 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 4
+========================================================================
+Received Import Request.
+  Time since last request: 0.000018 seconds.
+  path: Assets/Tiles/GroundTiles/GroundPreset_15.asset
+  artifactKey: Guid(9cfe7a75c600a0f4fb6abdf03afec4ea) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Tiles/GroundTiles/GroundPreset_15.asset using Guid(9cfe7a75c600a0f4fb6abdf03afec4ea) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '6275dbd58867174db7314b785cf37519') in 0.008131 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 4
+========================================================================
+Received Import Request.
+  Time since last request: 0.000025 seconds.
+  path: Assets/Tiles/GroundTiles/GroundModern_61.asset
+  artifactKey: Guid(8a30a722c408c7e4ea10e9cab13f3f33) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Tiles/GroundTiles/GroundModern_61.asset using Guid(8a30a722c408c7e4ea10e9cab13f3f33) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: 'a0850916cf2aef81802753c9c2341147') in 0.007515 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 4
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/Tiles/GroundTiles/GroundModern_57.asset
+  artifactKey: Guid(0ed1ffe4cdf4eec4bb0559514fbc5474) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Tiles/GroundTiles/GroundModern_57.asset using Guid(0ed1ffe4cdf4eec4bb0559514fbc5474) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: 'a2e441dd04b4d9a13bee404f73932a0e') in 0.006649 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 4
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Assets/Tiles/GroundTiles/GroundModern_46.asset
+  artifactKey: Guid(be6ec70e5a9e74a49afdd0be33b054c4) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Tiles/GroundTiles/GroundModern_46.asset using Guid(be6ec70e5a9e74a49afdd0be33b054c4) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: 'c4061a59bacbbbb751dc20720a8d32b5') in 0.006686 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 4
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Assets/Tiles/GroundTiles/GroundModern_32.asset
+  artifactKey: Guid(d11e460fd2ce690478ff171f689c3991) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Tiles/GroundTiles/GroundModern_32.asset using Guid(d11e460fd2ce690478ff171f689c3991) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '70d15f9eb62f366c8c14e905de37d387') in 0.007262 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 4
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/Tiles/GroundTiles/GroundModern_29.asset
+  artifactKey: Guid(a2988646be6a44c47a321c760fa5e0f1) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Tiles/GroundTiles/GroundModern_29.asset using Guid(a2988646be6a44c47a321c760fa5e0f1) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '6c7f447ed7f6524ecdfa12cd08b39df8') in 0.008689 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 4
+========================================================================
+Received Import Request.
+  Time since last request: 0.000018 seconds.
+  path: Assets/Tiles/GroundTiles/GroundModern_25.asset
+  artifactKey: Guid(f5e42f5032c1a5d4db3ed8cd00380948) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Tiles/GroundTiles/GroundModern_25.asset using Guid(f5e42f5032c1a5d4db3ed8cd00380948) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '4589476668334607da469af69d3f45f0') in 0.008526 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 4
+========================================================================
+Received Import Request.
+  Time since last request: 0.000018 seconds.
+  path: Assets/Tiles/GroundTiles/GroundModern_92.asset
+  artifactKey: Guid(0e26677226abdba4c8e70d933d39e02a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Tiles/GroundTiles/GroundModern_92.asset using Guid(0e26677226abdba4c8e70d933d39e02a) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: 'ce209cad707660df4bd0dbb44dcc5281') in 0.010297 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 4
+========================================================================
+Received Import Request.
+  Time since last request: 0.000015 seconds.
+  path: Assets/Tiles/GroundTiles/GroundModern_15.asset
+  artifactKey: Guid(94da6b3a02d7b6b4f86d95cbf923267d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Tiles/GroundTiles/GroundModern_15.asset using Guid(94da6b3a02d7b6b4f86d95cbf923267d) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: 'b9a1ef17ce86b820a4b7ddf3a4333b12') in 0.006928 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 4
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Assets/Tiles/GroundTiles/GroundModern_121.asset
+  artifactKey: Guid(97c084bcdec361048a84377579a259a6) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Tiles/GroundTiles/GroundModern_121.asset using Guid(97c084bcdec361048a84377579a259a6) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: 'd3e503d8ed949a3b1dafd21d4cc138e7') in 0.009219 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 4
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/Tiles/GroundTiles/GroundModern_13.asset
+  artifactKey: Guid(c9579657ccad5c44d83798cb301f40a3) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Tiles/GroundTiles/GroundModern_13.asset using Guid(c9579657ccad5c44d83798cb301f40a3) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '6d39ed165d15312a38da92df015e2a0f') in 0.007039 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 4
+========================================================================
+Received Import Request.
+  Time since last request: 0.000016 seconds.
+  path: Assets/Tiles/GroundTiles/GroundModern_89.asset
+  artifactKey: Guid(de42083aff01c6943b2bf6a6e79c0a88) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Tiles/GroundTiles/GroundModern_89.asset using Guid(de42083aff01c6943b2bf6a6e79c0a88) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: 'c97fd91b62a0e9fd11415488aea4101c') in 0.007003 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 4
+========================================================================
+Received Import Request.
+  Time since last request: 0.000016 seconds.
+  path: Assets/Tiles/GroundTiles/GroundModern_22.asset
+  artifactKey: Guid(8912f61c5eb967246a02b84a0bf52b71) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Tiles/GroundTiles/GroundModern_22.asset using Guid(8912f61c5eb967246a02b84a0bf52b71) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '045d5ccbf9622ff3a98d35062a1e5f72') in 0.007949 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 4
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/Tiles/GroundTiles/GroundModern_7.asset
+  artifactKey: Guid(d9841b2de6cf4594f947b9a722644309) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Tiles/GroundTiles/GroundModern_7.asset using Guid(d9841b2de6cf4594f947b9a722644309) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '22064bbcc956485e51d52dc205d96784') in 0.007603 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 4
+========================================================================
+Received Import Request.
+  Time since last request: 0.000027 seconds.
+  path: Assets/Tiles/GroundTiles/GroundModern_99.asset
+  artifactKey: Guid(e1f79ac163cf3dd4ea358b43678c63ca) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Tiles/GroundTiles/GroundModern_99.asset using Guid(e1f79ac163cf3dd4ea358b43678c63ca) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '119c2edd2fed9c5674ffbc7204b51e70') in 0.009588 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 4
+========================================================================
+Received Import Request.
+  Time since last request: 0.000016 seconds.
+  path: Assets/Tiles/GroundTiles/GroundModern_24.asset
+  artifactKey: Guid(360b9ee1a10236a47806b74d15d70e00) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Tiles/GroundTiles/GroundModern_24.asset using Guid(360b9ee1a10236a47806b74d15d70e00) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: 'be60d9c0e6d75ec5b3c1aac7740bd0e8') in 0.015087 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 4
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/Tiles/GroundTiles/GroundModern_84.asset
+  artifactKey: Guid(c3f247cfc2ae7794da1652aa3153125f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Tiles/GroundTiles/GroundModern_84.asset using Guid(c3f247cfc2ae7794da1652aa3153125f) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: 'b66100e49b1b58ed6ab5e082714e6a15') in 0.013113 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 4
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/Tiles/GroundTiles/GroundModern_90.asset
+  artifactKey: Guid(e0bac767c66d2444d85ee9b6a6231422) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Tiles/GroundTiles/GroundModern_90.asset using Guid(e0bac767c66d2444d85ee9b6a6231422) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '6c0f4bec4ed6aa91ddaac9041d81c814') in 0.007752 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 4
+========================================================================
+Received Import Request.
+  Time since last request: 0.000015 seconds.
+  path: Assets/Tiles/GroundTiles/GroundModern_3.asset
+  artifactKey: Guid(2ea0e83e7b6a6ce439630a2b7f148607) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Tiles/GroundTiles/GroundModern_3.asset using Guid(2ea0e83e7b6a6ce439630a2b7f148607) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '73c61e32dbf9bdf41d56653ad238e84d') in 0.010706 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 4
+========================================================================
+Received Import Request.
+  Time since last request: 0.000020 seconds.
+  path: Assets/Tiles/GroundTiles/GroundModern_91.asset
+  artifactKey: Guid(34d826defda766d4ba3dd4cfda8311e5) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Tiles/GroundTiles/GroundModern_91.asset using Guid(34d826defda766d4ba3dd4cfda8311e5) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '7490e18473630d347983fd43860571a6') in 0.008851 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 4
+========================================================================
+Received Import Request.
+  Time since last request: 0.006721 seconds.
+  path: Assets/Tiles/GroundTiles/GroundPreset_10.asset
+  artifactKey: Guid(113e60280977e724d92abc7624cd9bed) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Tiles/GroundTiles/GroundPreset_10.asset using Guid(113e60280977e724d92abc7624cd9bed) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '512a22f0effb9c8419eb871bbb7220da') in 0.008370 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 4
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Assets/Tiles/GroundTiles/GroundPreset_14.asset
+  artifactKey: Guid(8e91b1dab4a172f418c9fc5106658ee7) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Tiles/GroundTiles/GroundPreset_14.asset using Guid(8e91b1dab4a172f418c9fc5106658ee7) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '1f82d26e267e5919a4ce0bd760dd0474') in 0.011445 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 4
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/Tiles/GroundTiles/GroundModern_70.asset
+  artifactKey: Guid(7f346adb7461e494e8c0da9ad36e4475) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Tiles/GroundTiles/GroundModern_70.asset using Guid(7f346adb7461e494e8c0da9ad36e4475) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '87d9cc38f9c6c5fc9d17069492097373') in 0.020062 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 4
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/Tiles/GroundTiles/GroundModern_120.asset
+  artifactKey: Guid(efa0b6c5b2c9ba24e8c793ead689f7fe) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Tiles/GroundTiles/GroundModern_120.asset using Guid(efa0b6c5b2c9ba24e8c793ead689f7fe) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: 'caa5ceef586c1bc92ecc52511a556c5e') in 0.009467 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 4
+========================================================================
+Received Import Request.
+  Time since last request: 0.000020 seconds.
+  path: Assets/Tiles/GroundTiles/GroundPreset_11.asset
+  artifactKey: Guid(4e6e4ab045caf724181ac037155bf1fa) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Tiles/GroundTiles/GroundPreset_11.asset using Guid(4e6e4ab045caf724181ac037155bf1fa) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '78a7f15bb28d1e509c5ba850efbf52e4') in 0.009200 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 4
+========================================================================
+Received Import Request.
+  Time since last request: 0.000029 seconds.
+  path: Assets/Tiles/GroundTiles/GroundModern_55.asset
+  artifactKey: Guid(10bee6dd9c6a32e49a4bc71b6a504adf) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Tiles/GroundTiles/GroundModern_55.asset using Guid(10bee6dd9c6a32e49a4bc71b6a504adf) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '0325f4c78efc425b65a98f7f0e6be27c') in 0.009971 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 4
+========================================================================
+Received Import Request.
+  Time since last request: 0.000015 seconds.
+  path: Assets/Tiles/GroundTiles/GroundModern_118.asset
+  artifactKey: Guid(26ba0189d19b520459bac1b45e2f8c0f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Tiles/GroundTiles/GroundModern_118.asset using Guid(26ba0189d19b520459bac1b45e2f8c0f) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '729443f3fcfe9db7acface1a188fdbc5') in 0.007310 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 4
+========================================================================
+Received Import Request.
+  Time since last request: 0.000016 seconds.
+  path: Assets/Tiles/GroundTiles/GroundPreset_0.asset
+  artifactKey: Guid(57cc54f8974c71048940cead23358516) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Tiles/GroundTiles/GroundPreset_0.asset using Guid(57cc54f8974c71048940cead23358516) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '4fca1c167cf8582ad9a7836623496776') in 0.008555 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 4
+========================================================================
+Received Import Request.
+  Time since last request: 0.000016 seconds.
+  path: Assets/Tiles/GroundTiles/GroundModern_20.asset
+  artifactKey: Guid(0be64989369fc594eb67b50ed130536b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Tiles/GroundTiles/GroundModern_20.asset using Guid(0be64989369fc594eb67b50ed130536b) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: 'bf782a9302bc93428073c2f364385969') in 0.008145 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 4
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/Tiles/GroundTiles/GroundModern_62.asset
+  artifactKey: Guid(d3716fa27ce00164d981c017af835fd4) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Tiles/GroundTiles/GroundModern_62.asset using Guid(d3716fa27ce00164d981c017af835fd4) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '23b7b02f91b22bc588bfc3aef9957551') in 0.010611 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 4
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Assets/Tiles/GroundTiles/GroundModern_104.asset
+  artifactKey: Guid(4d8728ec3ee54f24a992ab187d3432d4) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Tiles/GroundTiles/GroundModern_104.asset using Guid(4d8728ec3ee54f24a992ab187d3432d4) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '05925d0c6dcf94b761e18ba9a3b4fd4c') in 0.012005 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 4
+========================================================================
+Received Import Request.
+  Time since last request: 0.000020 seconds.
+  path: Assets/Tiles/GroundTiles/GroundModern_6.asset
+  artifactKey: Guid(7ee337586f1ff4948bdf26eb0c1b0efa) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Tiles/GroundTiles/GroundModern_6.asset using Guid(7ee337586f1ff4948bdf26eb0c1b0efa) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: 'c2d4b729f2e8bb65fe0241d9a46177d4') in 0.007501 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 4
+========================================================================
+Received Import Request.
+  Time since last request: 0.000016 seconds.
+  path: Assets/Tiles/GroundTiles/GroundModern_4.asset
+  artifactKey: Guid(1df43931369100b4c952fb03c8d3d12c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Tiles/GroundTiles/GroundModern_4.asset using Guid(1df43931369100b4c952fb03c8d3d12c) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '53bef38c11dd51559a7f816d217d3dbb') in 0.014700 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 4
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/Tiles/GroundTiles/GroundModern_9.asset
+  artifactKey: Guid(cb5ceacdb31de1c4bb33fae5d0efe5e5) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Tiles/GroundTiles/GroundModern_9.asset using Guid(cb5ceacdb31de1c4bb33fae5d0efe5e5) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '601690062793e72afe1a13cd6d23f5f2') in 0.012842 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 4
+========================================================================
+Received Import Request.
+  Time since last request: 0.000018 seconds.
+  path: Assets/Tiles/GroundTiles/GroundModern_26.asset
+  artifactKey: Guid(409fe757e762c1e458bcd8c50e114103) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Tiles/GroundTiles/GroundModern_26.asset using Guid(409fe757e762c1e458bcd8c50e114103) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: 'be1cf2028e307e6034a1d7afd477161a') in 0.010645 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 4
+========================================================================
+Received Import Request.
+  Time since last request: 0.000018 seconds.
+  path: Assets/Tiles/GroundTiles/GroundModern_74.asset
+  artifactKey: Guid(d68a14d063ed8a24abeb2f4c3fa1a2b5) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Tiles/GroundTiles/GroundModern_74.asset using Guid(d68a14d063ed8a24abeb2f4c3fa1a2b5) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '4d1a02c0526460eedc417dd63e7ba7b0') in 0.014253 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 4
+========================================================================
+Received Import Request.
+  Time since last request: 0.262029 seconds.
+  path: Assets/Tiles/GroundTiles/GroundPreset_27.asset
+  artifactKey: Guid(75cf62636be509c45832014d3571e38f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Tiles/GroundTiles/GroundPreset_27.asset using Guid(75cf62636be509c45832014d3571e38f) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '518f816ed28210d7b1f0f8639e1de3f5') in 0.012597 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 4
+========================================================================
+Received Import Request.
+  Time since last request: 0.000018 seconds.
+  path: Assets/Tiles/GroundTiles/GroundPreset_33.asset
+  artifactKey: Guid(ab8e90bb261543948978384ea95440a9) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Tiles/GroundTiles/GroundPreset_33.asset using Guid(ab8e90bb261543948978384ea95440a9) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '0ed8c766bf5f39219efca0a5ce49416b') in 0.012810 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 4
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Assets/Tiles/GroundTiles/GroundPreset_42.asset
+  artifactKey: Guid(80ed974a77479954c83f90c3000bf3e0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Tiles/GroundTiles/GroundPreset_42.asset using Guid(80ed974a77479954c83f90c3000bf3e0) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '81088da2f9b7a409bac4c932fa2e759a') in 0.013221 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 4
+========================================================================
+Received Import Request.
+  Time since last request: 0.000020 seconds.
+  path: Assets/Tiles/GroundTiles/GroundPreset_60.asset
+  artifactKey: Guid(e1be23e7466dd9a4eb3a5343ff8e47a0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Tiles/GroundTiles/GroundPreset_60.asset using Guid(e1be23e7466dd9a4eb3a5343ff8e47a0) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '6745b3cc20b0dd857fa9ef0f843e1951') in 0.010752 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 4
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/Tiles/GroundTiles/GroundPreset_65.asset
+  artifactKey: Guid(b1b7e84756954c340a1ff4bd655e46e0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Tiles/GroundTiles/GroundPreset_65.asset using Guid(b1b7e84756954c340a1ff4bd655e46e0) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '9aa39dcb26d061b8bc845aa4d4e4b3d6') in 0.008990 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 4
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Assets/Tiles/GroundTiles/GroundPreset_72.asset
+  artifactKey: Guid(2c79167f6abeff7469cc1d07c9c688ce) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Tiles/GroundTiles/GroundPreset_72.asset using Guid(2c79167f6abeff7469cc1d07c9c688ce) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '3aebce0c2fae21ee99635c20a5cd75b1') in 0.011679 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 4
+========================================================================
+Received Import Request.
+  Time since last request: 0.000018 seconds.
+  path: Assets/Tiles/GroundTiles/GroundPreset_75.asset
+  artifactKey: Guid(52f1b8784ee26b746905f0c83c42f056) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Tiles/GroundTiles/GroundPreset_75.asset using Guid(52f1b8784ee26b746905f0c83c42f056) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: 'afd7a0ff7aa1472ed80a1a3a3852a2fa') in 0.009405 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 4
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Assets/Tiles/GroundTiles/GroundPreset_92.asset
+  artifactKey: Guid(d654faf49396920429969e1a4eb748f8) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Tiles/GroundTiles/GroundPreset_92.asset using Guid(d654faf49396920429969e1a4eb748f8) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '577d3130bcf86744d6adce76d7f7ba96') in 0.010153 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 4
+========================================================================
+Received Import Request.
+  Time since last request: 0.000020 seconds.
+  path: Assets/Tiles/GroundTiles/GroundPreset_76.asset
+  artifactKey: Guid(8d09b9d003e033b42bc98d226838394e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Tiles/GroundTiles/GroundPreset_76.asset using Guid(8d09b9d003e033b42bc98d226838394e) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '94130f5a2537b2ad1a5ada082b3410cc') in 0.007043 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 4
+========================================================================
+Received Import Request.
+  Time since last request: 0.000029 seconds.
+  path: Assets/Tiles/GroundTiles/GroundPreset_87.asset
+  artifactKey: Guid(16c52f03c6c835e47952c4000f13a3fa) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Tiles/GroundTiles/GroundPreset_87.asset using Guid(16c52f03c6c835e47952c4000f13a3fa) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '84c6d5ebd863f093020c04092c8613e3') in 0.015087 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 4
+========================================================================
+Received Import Request.
+  Time since last request: 0.000018 seconds.
+  path: Assets/Tiles/GroundTiles/GroundPreset_80.asset
+  artifactKey: Guid(2117cf91e95f3e44ea00d5131b72fc91) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Tiles/GroundTiles/GroundPreset_80.asset using Guid(2117cf91e95f3e44ea00d5131b72fc91) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: 'cb8d8ea0839af7dfa46d69449480f4c9') in 0.010132 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 4
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Assets/Tiles/GroundTiles/GroundPreset_47.asset
+  artifactKey: Guid(ce5839e8714a05145825c5e186cdb698) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Tiles/GroundTiles/GroundPreset_47.asset using Guid(ce5839e8714a05145825c5e186cdb698) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '304cb1c4b495a615d2d560908e54d50b') in 0.013306 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 4
+========================================================================
+Received Import Request.
+  Time since last request: 0.000015 seconds.
+  path: Assets/Tiles/GroundTiles/GroundPreset_32.asset
+  artifactKey: Guid(14eabbdc9ca505d48b13314dd5f69b0b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Tiles/GroundTiles/GroundPreset_32.asset using Guid(14eabbdc9ca505d48b13314dd5f69b0b) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '3d068689f8b58e0581db9a1f9645dc78') in 0.009930 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 4
+========================================================================
+Received Import Request.
+  Time since last request: 0.190306 seconds.
+  path: Assets/Tiles/GroundTiles/GroundPreset_96.asset
+  artifactKey: Guid(b544e2f7466eb1d4a94f3a3af4b78f77) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Tiles/GroundTiles/GroundPreset_96.asset using Guid(b544e2f7466eb1d4a94f3a3af4b78f77) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: 'e29e7d14379beedab33fdeab7c29b7eb') in 0.017288 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 4
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Assets/Tiles/GroundTiles/GroundPreset_108.asset
+  artifactKey: Guid(1adcaefb05932c3468d702253e0f60b4) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Tiles/GroundTiles/GroundPreset_108.asset using Guid(1adcaefb05932c3468d702253e0f60b4) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: 'cf52ddc6144f11a456ec81085e597eca') in 0.008606 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 4
+========================================================================
+Received Import Request.
+  Time since last request: 0.000016 seconds.
+  path: Assets/Tiles/GroundTiles/GroundPreset_115.asset
+  artifactKey: Guid(6b2d800a71c6aa544be91b91f94d535e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Tiles/GroundTiles/GroundPreset_115.asset using Guid(6b2d800a71c6aa544be91b91f94d535e) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '5aa0e77adfdbbd4451c3a3c855f0ae9c') in 0.011105 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 4
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Assets/Tiles/GroundTiles/GroundPreset_102.asset
+  artifactKey: Guid(121245bd1e57dc74aa9f63ba3472de46) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Tiles/GroundTiles/GroundPreset_102.asset using Guid(121245bd1e57dc74aa9f63ba3472de46) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '807c5a400a1aa3019efb0dde50ba6972') in 0.014048 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 4
+========================================================================
+Received Import Request.
+  Time since last request: 0.000015 seconds.
+  path: Assets/Tiles/GroundTiles/GroundPreset_120.asset
+  artifactKey: Guid(474dea5e36115a74ea01cb014c13c2bb) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Tiles/GroundTiles/GroundPreset_120.asset using Guid(474dea5e36115a74ea01cb014c13c2bb) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '7e61530e6b511af39478753ea0dccc67') in 0.010498 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 4
+========================================================================
+Received Import Request.
+  Time since last request: 0.000016 seconds.
+  path: Assets/Tiles/GroundTiles/GroundPreset_118.asset
+  artifactKey: Guid(ccdddbf19b8968b4cbc517392b2b78ac) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Tiles/GroundTiles/GroundPreset_118.asset using Guid(ccdddbf19b8968b4cbc517392b2b78ac) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '4313c2ef31837bf364f7e16551394fd8') in 0.009839 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 4
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Assets/Tiles/GroundTiles/GroundPreset_116.asset
+  artifactKey: Guid(25e42d23867f34a4f8eef213b911dbe4) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Tiles/GroundTiles/GroundPreset_116.asset using Guid(25e42d23867f34a4f8eef213b911dbe4) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '14d0f67f5ee4eb04e86aae21bd1363df') in 0.009155 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 4
+========================================================================
+Received Import Request.
+  Time since last request: 4.019121 seconds.
+  path: Assets/Tiles/WallsTiles/Environment_1.asset
+  artifactKey: Guid(a67a2939cb9200a42b5c8fd46b165651) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Tiles/WallsTiles/Environment_1.asset using Guid(a67a2939cb9200a42b5c8fd46b165651) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: 'accf247a85e91d2a3fd94cfb448cced2') in 0.007955 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 4
+========================================================================
+Received Import Request.
+  Time since last request: 0.000015 seconds.
+  path: Assets/Tiles/WallsTiles/Environment_23.asset
+  artifactKey: Guid(24be153f93762774283dee655632e667) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Tiles/WallsTiles/Environment_23.asset using Guid(24be153f93762774283dee655632e667) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: 'ca1ef6a33f8fbd00f593d8410c73f29a') in 0.007199 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 4
+========================================================================
+Received Import Request.
+  Time since last request: 0.000018 seconds.
+  path: Assets/Tiles/WallsTiles/Environment_22.asset
+  artifactKey: Guid(700f8c3832afe5f4884e2f827f449dff) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Tiles/WallsTiles/Environment_22.asset using Guid(700f8c3832afe5f4884e2f827f449dff) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '8a29eaac1f3863825c456389c1ab9507') in 0.006432 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 4
+========================================================================
+Received Import Request.
+  Time since last request: 0.000018 seconds.
+  path: Assets/Tiles/WallsTiles/Environment_25.asset
+  artifactKey: Guid(41361437006213346aa6ad4acb9b3d21) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Tiles/WallsTiles/Environment_25.asset using Guid(41361437006213346aa6ad4acb9b3d21) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '80da3ed98e8f9893c35bb16a3c290c96') in 0.005688 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 4
+========================================================================
+Received Import Request.
+  Time since last request: 0.000024 seconds.
+  path: Assets/Tiles/WallsTiles/Environment_6.asset
+  artifactKey: Guid(a03939b2ea3fdac46b6c94dc3aae278d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Tiles/WallsTiles/Environment_6.asset using Guid(a03939b2ea3fdac46b6c94dc3aae278d) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '346b74966e7c67ce1aa5574a02287a86') in 0.004882 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 4
+========================================================================
+Received Prepare
+Caller must complete domain reload
+0x00007ff6334e36ad (Unity) StackWalker::GetCurrentCallstack
+0x00007ff6334e8789 (Unity) StackWalker::ShowCallstack
+0x00007ff6344dc9e1 (Unity) GetStacktrace
+0x00007ff634b98dee (Unity) DebugStringToFile
+0x00007ff634b98b2a (Unity) AssertImplementation
+0x00007ff63437996c (Unity) Internal_ADB_WorkerOnly_DomainReload
+0x00007ff634861884 (Unity) WorkerDomainReloadV2
+0x00007ff634882a95 (Unity) <lambda_b37b41f03089e3cb3f55061bbc93253d>::operator()
+0x00007ff6348be2c2 (Unity) asio::detail::completion_handler<core::mutable_function<void __cdecl(void)>,asio::io_context::basic_executor_type<std::allocator<void>,0> >::do_complete
+0x00007ff6348aa26e (Unity) asio::detail::win_iocp_io_context::do_one
+0x00007ff6348abed4 (Unity) asio::detail::win_iocp_io_context::run
+0x00007ff6348bc66c (Unity) IOService::Run
+0x00007ff63488facf (Unity) AssetImportWorkerClient::Run
+0x00007ff63485b437 (Unity) RunAssetImportWorkerClientV2
+0x00007ff63485b4bb (Unity) RunAssetImporterV2
+0x00007ff63405247e (Unity) Application::InitializeProject
+0x00007ff6344e7685 (Unity) WinMain
+0x00007ff6358b23fe (Unity) __scrt_common_main_seh
+0x00007ffce8797344 (KERNEL32) BaseThreadInitThunk
+0x00007ffce97e26b1 (ntdll) RtlUserThreadStart
+
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  0.670 seconds
+Native extension for LinuxStandalone target not found
+Native extension for WindowsStandalone target not found
+Native extension for iOS target not found
+Native extension for Android target not found
+Native extension for WebGL target not found
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  1.247 seconds
+Domain Reload Profiling: 1914ms
+	BeginReloadAssembly (335ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (6ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (31ms)
+	RebuildCommonClasses (35ms)
+	RebuildNativeTypeToScriptingClass (13ms)
+	initialDomainReloadingComplete (31ms)
+	LoadAllAssembliesAndSetupDomain (253ms)
+		LoadAssemblies (311ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (20ms)
+			TypeCache.Refresh (8ms)
+				TypeCache.ScanAssembly (0ms)
+			ScanForSourceGeneratedMonoScriptInfo (0ms)
+			ResolveRequiredComponents (11ms)
+	FinalizeReload (1247ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (662ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (44ms)
+			SetLoadedEditorAssemblies (5ms)
+			RefreshPlugins (0ms)
+			BeforeProcessingInitializeOnLoad (86ms)
+			ProcessInitializeOnLoadAttributes (420ms)
+			ProcessInitializeOnLoadMethodAttributes (100ms)
+			AfterProcessingInitializeOnLoad (8ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (12ms)
+Refreshing native plugins compatible for Editor in 8.46 ms, found 2 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 3019 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 14 unused Assets / (351.8 KB). Loaded Objects now: 3655.
+Memory consumption went from 141.5 MB to 141.1 MB.
+Total: 4.079100 ms (FindLiveObjects: 0.265200 ms CreateObjectMapping: 0.110900 ms MarkObjects: 3.608900 ms  DeleteObjects: 0.093200 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:SearchIndexIgnoredProperties: e643bd26f0fe6173181afceb89e7c659 -> 
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:AudioImporter_EditorPlatform: d09bf68614088b80899f8185d706f6e7 -> 
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:CustomObjectIndexerAttribute: 72b91833f83ae208fae7752999fa3104 -> 
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+========================================================================
+Received Import Request.
+  Time since last request: 134.134306 seconds.
+  path: Assets
+  artifactKey: Guid(00000000000000001000000000000000) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets using Guid(00000000000000001000000000000000) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: 'ae5280ad91af67e2a353905758f96678') in 0.003925 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time since last request: 7.726373 seconds.
+  path: Assets/Resources
+  artifactKey: Guid(c15a15d135b58c341ada48325d60cfc7) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources using Guid(c15a15d135b58c341ada48325d60cfc7) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: 'a01a3ce5df3f1da1f3241a179f658372') in 0.000848 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time since last request: 4.046507 seconds.
+  path: Assets/Animation
+  artifactKey: Guid(334cc0488618cc4468979a0e236ce868) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Animation using Guid(334cc0488618cc4468979a0e236ce868) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '9967dfc986d7c9afcd582b7d553ae5af') in 0.000546 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time since last request: 1.052230 seconds.
+  path: Assets/Animation/Effects
+  artifactKey: Guid(da8c8542ca5e6584a913862bfda70864) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Animation/Effects using Guid(da8c8542ca5e6584a913862bfda70864) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: 'e03067facb3bfa6b00d3be9ea9e883f8') in 0.000532 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time since last request: 0.811634 seconds.
+  path: Assets/Animation/Effects/BloodFountain
+  artifactKey: Guid(e17102b2c21405c44af5c8e30c4d3b5f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Animation/Effects/BloodFountain using Guid(e17102b2c21405c44af5c8e30c4d3b5f) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '2912f949a80e0a4aec5294dd5b4607a3') in 0.000524 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time since last request: 0.935444 seconds.
+  path: Assets/Animation/Effects/BloodFountain/Creating.anim
+  artifactKey: Guid(ae10a71a4baf08346bace24914f64ac8) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Animation/Effects/BloodFountain/Creating.anim using Guid(ae10a71a4baf08346bace24914f64ac8) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: 'f286f631f12f1d07543477d07ca855f8') in 0.009921 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 24.358014 seconds.
+  path: Assets/VIDE
+  artifactKey: Guid(6468ba9a2816a4140978dbaa7629ecce) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/VIDE using Guid(6468ba9a2816a4140978dbaa7629ecce) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '17f7bacdec6ebe702b852c334892d51b') in 0.000508 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time since last request: 5.461607 seconds.
+  path: Assets/LightMaterials
+  artifactKey: Guid(514323a42dd339442a35c1b9e48df877) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/LightMaterials using Guid(514323a42dd339442a35c1b9e48df877) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '7807da762405d72e985ea63061c4f87d') in 0.000534 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time since last request: 0.095319 seconds.
+  path: Assets/LightMaterials/Ground.mat
+  artifactKey: Guid(02ef16df0e3d90343883c27b677a6065) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/LightMaterials/Ground.mat using Guid(02ef16df0e3d90343883c27b677a6065) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: 'ba2a8affc3d766760a53d6f9a70d9239') in 0.226413 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 21
+========================================================================
+Received Import Request.
+  Time since last request: 2.874183 seconds.
+  path: Assets/LightMaterials/hero
+  artifactKey: Guid(010c4c653d39ea34f8696c1d10d6136f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/LightMaterials/hero using Guid(010c4c653d39ea34f8696c1d10d6136f) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '1372b3b5b9de57d3d2a14ef78f1a04b9') in 0.000718 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time since last request: 0.048735 seconds.
+  path: Assets/LightMaterials/hero/LightArmor.mat
+  artifactKey: Guid(b2173a2bbb3901445807ec60601ed4d2) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/LightMaterials/hero/LightArmor.mat using Guid(b2173a2bbb3901445807ec60601ed4d2) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '82ff78a42b22ace341cbbc36b7a94d27') in 0.059066 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.000018 seconds.
+  path: Assets/LightMaterials/hero/VestArmor.mat
+  artifactKey: Guid(ae4958ead3821fd418c68dcace675c5e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/LightMaterials/hero/VestArmor.mat using Guid(ae4958ead3821fd418c68dcace675c5e) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: 'e0a0b8592771622b5999de9bbc7af872') in 0.017708 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/LightMaterials/hero/NoArmor.mat
+  artifactKey: Guid(b38a79d7e4af4834da41e2e378d228f3) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/LightMaterials/hero/NoArmor.mat using Guid(b38a79d7e4af4834da41e2e378d228f3) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '42e06e33c0f7a1cb5a4302543a90209c') in 0.013871 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 2.505160 seconds.
+  path: Assets/LightMaterials/NPC
+  artifactKey: Guid(1a51e93c45e6fca43872dfb3773cdf85) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/LightMaterials/NPC using Guid(1a51e93c45e6fca43872dfb3773cdf85) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '2ebcd7a47b9a773436d8ffcf1feb144a') in 0.000597 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time since last request: 0.044003 seconds.
+  path: Assets/LightMaterials/NPC/Cultist.mat
+  artifactKey: Guid(30709947b59f6d24e9d918d309cb692c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/LightMaterials/NPC/Cultist.mat using Guid(30709947b59f6d24e9d918d309cb692c) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: 'ffc56293c891a895d0cd22b954bd0950') in 0.021188 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.000020 seconds.
+  path: Assets/LightMaterials/NPC/OldMan.mat
+  artifactKey: Guid(75db44b5c95f90240b33a5fc6226592f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/LightMaterials/NPC/OldMan.mat using Guid(75db44b5c95f90240b33a5fc6226592f) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '22a561d435da3370ab0d7ccca8f06635') in 0.040163 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.000018 seconds.
+  path: Assets/LightMaterials/NPC/ShopKeeper.mat
+  artifactKey: Guid(ae87efcd5eddf234da741bd53d6f1a97) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/LightMaterials/NPC/ShopKeeper.mat using Guid(ae87efcd5eddf234da741bd53d6f1a97) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '95d5c24139ce5b747c7ce52d612e29c5') in 0.053441 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.000219 seconds.
+  path: Assets/LightMaterials/NPC/Soldier.mat
+  artifactKey: Guid(cd488a73c8dfe544b871e72df28c1462) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/LightMaterials/NPC/Soldier.mat using Guid(cd488a73c8dfe544b871e72df28c1462) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: 'ef554037b7d23b88de728c06005328c1') in 0.011957 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 4.134620 seconds.
+  path: Assets/Fonts/uni0563-webfont.ttf
+  artifactKey: Guid(7c2f6c1a23bd5e14cbff71e0cbffaca2) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Fonts/uni0563-webfont.ttf using Guid(7c2f6c1a23bd5e14cbff71e0cbffaca2) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '4ced63d6472a3404a62d7f628a947882') in 0.028997 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 5
+========================================================================
+Received Import Request.
+  Time since last request: 15.623719 seconds.
+  path: Assets/Sprites/backGrounds/Main menu background.png
+  artifactKey: Guid(3177ec471d4e6cb41ad08fa0afe67747) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Sprites/backGrounds/Main menu background.png using Guid(3177ec471d4e6cb41ad08fa0afe67747) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: 'c018a115add58d2ef14fbfef8e7d9ca9') in 0.030389 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 3.559040 seconds.
+  path: Assets/Sprites/backGrounds/Ingame/BackGroundCave.png
+  artifactKey: Guid(051d80ac153d8b74aae1b64a1cc646cf) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Sprites/backGrounds/Ingame/BackGroundCave.png using Guid(051d80ac153d8b74aae1b64a1cc646cf) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '54ad07c385d66aac7094c9f866db3648') in 0.026799 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 6
+========================================================================
+Received Prepare
+Caller must complete domain reload
+0x00007ff6334e36ad (Unity) StackWalker::GetCurrentCallstack
+0x00007ff6334e8789 (Unity) StackWalker::ShowCallstack
+0x00007ff6344dc9e1 (Unity) GetStacktrace
+0x00007ff634b98dee (Unity) DebugStringToFile
+0x00007ff634b98b2a (Unity) AssertImplementation
+0x00007ff63437996c (Unity) Internal_ADB_WorkerOnly_DomainReload
+0x00007ff634861884 (Unity) WorkerDomainReloadV2
+0x00007ff634882a95 (Unity) <lambda_b37b41f03089e3cb3f55061bbc93253d>::operator()
+0x00007ff6348be2c2 (Unity) asio::detail::completion_handler<core::mutable_function<void __cdecl(void)>,asio::io_context::basic_executor_type<std::allocator<void>,0> >::do_complete
+0x00007ff6348aa26e (Unity) asio::detail::win_iocp_io_context::do_one
+0x00007ff6348abed4 (Unity) asio::detail::win_iocp_io_context::run
+0x00007ff6348bc66c (Unity) IOService::Run
+0x00007ff63488facf (Unity) AssetImportWorkerClient::Run
+0x00007ff63485b437 (Unity) RunAssetImportWorkerClientV2
+0x00007ff63485b4bb (Unity) RunAssetImporterV2
+0x00007ff63405247e (Unity) Application::InitializeProject
+0x00007ff6344e7685 (Unity) WinMain
+0x00007ff6358b23fe (Unity) __scrt_common_main_seh
+0x00007ffce8797344 (KERNEL32) BaseThreadInitThunk
+0x00007ffce97e26b1 (ntdll) RtlUserThreadStart
+
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  0.700 seconds
+Native extension for LinuxStandalone target not found
+Native extension for WindowsStandalone target not found
+Native extension for iOS target not found
+Native extension for Android target not found
+Native extension for WebGL target not found
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  1.301 seconds
+Domain Reload Profiling: 1998ms
+	BeginReloadAssembly (360ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (13ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (34ms)
+	RebuildCommonClasses (35ms)
+	RebuildNativeTypeToScriptingClass (14ms)
+	initialDomainReloadingComplete (34ms)
+	LoadAllAssembliesAndSetupDomain (255ms)
+		LoadAssemblies (332ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (17ms)
+			TypeCache.Refresh (6ms)
+				TypeCache.ScanAssembly (0ms)
+			ScanForSourceGeneratedMonoScriptInfo (0ms)
+			ResolveRequiredComponents (10ms)
+	FinalizeReload (1302ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (714ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (46ms)
+			SetLoadedEditorAssemblies (6ms)
+			RefreshPlugins (0ms)
+			BeforeProcessingInitializeOnLoad (87ms)
+			ProcessInitializeOnLoadAttributes (464ms)
+			ProcessInitializeOnLoadMethodAttributes (104ms)
+			AfterProcessingInitializeOnLoad (8ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (13ms)
+Refreshing native plugins compatible for Editor in 4.80 ms, found 2 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 3019 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 14 unused Assets / (351.3 KB). Loaded Objects now: 3744.
+Memory consumption went from 142.4 MB to 142.0 MB.
+Total: 3.462000 ms (FindLiveObjects: 0.264700 ms CreateObjectMapping: 0.112200 ms MarkObjects: 2.977200 ms  DeleteObjects: 0.106700 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:SearchIndexIgnoredProperties: e643bd26f0fe6173181afceb89e7c659 -> 
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:AudioImporter_EditorPlatform: d09bf68614088b80899f8185d706f6e7 -> 
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:CustomObjectIndexerAttribute: 72b91833f83ae208fae7752999fa3104 -> 
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+========================================================================
+Received Import Request.
+  Time since last request: 113.012974 seconds.
+  path: Assets/Sprites/Effects/Fireball.png
+  artifactKey: Guid(82c547b7c4234df4186f34b27b9c0a64) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Sprites/Effects/Fireball.png using Guid(82c547b7c4234df4186f34b27b9c0a64) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '3e072e664ebcfbc56e4eb3bc0e27d07d') in 0.083532 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 11
+========================================================================
+Received Import Request.
+  Time since last request: 0.000016 seconds.
+  path: Assets/Sprites/Effects/SoulArrow.png
+  artifactKey: Guid(940e7535887770a4b9170e2271e92039) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Sprites/Effects/SoulArrow.png using Guid(940e7535887770a4b9170e2271e92039) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: 'be0180af52896b021ec4d8acb135b104') in 0.023708 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 13
+========================================================================
+Received Import Request.
+  Time since last request: 0.000015 seconds.
+  path: Assets/Sprites/Effects/Rock.png
+  artifactKey: Guid(9deac1198c935204baff0171365dd54c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Sprites/Effects/Rock.png using Guid(9deac1198c935204baff0171365dd54c) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: 'cf2fe130cedb49b30971d9b1475771ae') in 0.019840 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 11
+========================================================================
+Received Import Request.
+  Time since last request: 19.245882 seconds.
+  path: Assets/Sprites/GroundPack/GroundPackCave.png
+  artifactKey: Guid(456e78cdfa7d411439650f27a8582840) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Sprites/GroundPack/GroundPackCave.png using Guid(456e78cdfa7d411439650f27a8582840) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: 'f4b7b01edaf59b22bdbd62640173d0ac') in 0.226566 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 96
+========================================================================
+Received Import Request.
+  Time since last request: 3.268018 seconds.
+  path: Assets/Sprites/hero/heroMage.png
+  artifactKey: Guid(ddaabc6e06caff94b9c47385930b20ae) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Sprites/hero/heroMage.png using Guid(ddaabc6e06caff94b9c47385930b20ae) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '862105947dd7a221ceb1522a9236d387') in 0.803258 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 402
+========================================================================
+Received Import Request.
+  Time since last request: 0.000027 seconds.
+  path: Assets/Sprites/hero/heroVest.png
+  artifactKey: Guid(8591ce425b1ec934ca6d98255982d267) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Sprites/hero/heroVest.png using Guid(8591ce425b1ec934ca6d98255982d267) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '1cffad6fca1a863656ebfaea4c412f41') in 0.627610 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 402
+Editor requested this worker to shutdown with reason: Scaling down because of idle timeout
+TcpMessagingSession - receive error
+AssetImportWorkerClient::OnTransportError - code=2 error=End of file
+AssetImportWorker is now disconnected from the server
+Process exiting
+Exiting without the bug reporter. Application will terminate with return code 0

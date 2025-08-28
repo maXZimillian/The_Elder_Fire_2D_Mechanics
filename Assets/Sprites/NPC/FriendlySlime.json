@@ -1,0 +1,129 @@
+{ "frames": [
+   {
+    "filename": "BowIdle_0",
+    "frame": { "x": 0, "y": 0, "w": 45, "h": 45 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 45, "h": 45 },
+    "sourceSize": { "w": 45, "h": 45 },
+    "duration": 100
+   },
+   {
+    "filename": "BowIdle_1",
+    "frame": { "x": 45, "y": 0, "w": 45, "h": 45 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 45, "h": 45 },
+    "sourceSize": { "w": 45, "h": 45 },
+    "duration": 100
+   },
+   {
+    "filename": "NeedHelpIdle_0",
+    "frame": { "x": 0, "y": 45, "w": 45, "h": 45 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 45, "h": 45 },
+    "sourceSize": { "w": 45, "h": 45 },
+    "duration": 100
+   },
+   {
+    "filename": "NeedHelpIdle_1",
+    "frame": { "x": 45, "y": 45, "w": 45, "h": 45 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 45, "h": 45 },
+    "sourceSize": { "w": 45, "h": 45 },
+    "duration": 100
+   },
+   {
+    "filename": "NeedHelpIdle_2",
+    "frame": { "x": 90, "y": 45, "w": 45, "h": 45 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 45, "h": 45 },
+    "sourceSize": { "w": 45, "h": 45 },
+    "duration": 100
+   },
+   {
+    "filename": "NeedHelpIdle_3",
+    "frame": { "x": 135, "y": 45, "w": 45, "h": 45 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 45, "h": 45 },
+    "sourceSize": { "w": 45, "h": 45 },
+    "duration": 100
+   },
+   {
+    "filename": "Eating_0",
+    "frame": { "x": 0, "y": 90, "w": 45, "h": 45 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 45, "h": 45 },
+    "sourceSize": { "w": 45, "h": 45 },
+    "duration": 100
+   },
+   {
+    "filename": "Eating_1",
+    "frame": { "x": 45, "y": 90, "w": 45, "h": 45 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 45, "h": 45 },
+    "sourceSize": { "w": 45, "h": 45 },
+    "duration": 100
+   },
+   {
+    "filename": "Eating_2",
+    "frame": { "x": 90, "y": 90, "w": 45, "h": 45 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 45, "h": 45 },
+    "sourceSize": { "w": 45, "h": 45 },
+    "duration": 100
+   },
+   {
+    "filename": "Eating_3",
+    "frame": { "x": 135, "y": 90, "w": 45, "h": 45 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 45, "h": 45 },
+    "sourceSize": { "w": 45, "h": 45 },
+    "duration": 100
+   },
+   {
+    "filename": "Idle_0",
+    "frame": { "x": 0, "y": 135, "w": 45, "h": 45 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 45, "h": 45 },
+    "sourceSize": { "w": 45, "h": 45 },
+    "duration": 100
+   },
+   {
+    "filename": "Idle_1",
+    "frame": { "x": 45, "y": 135, "w": 45, "h": 45 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 45, "h": 45 },
+    "sourceSize": { "w": 45, "h": 45 },
+    "duration": 100
+   }
+ ],
+ "meta": {
+  "app": "http://www.aseprite.org/",
+  "version": "1.2.21-dev",
+  "image": "FriendlySlime.png",
+  "format": "RGBA8888",
+  "size": { "w": 180, "h": 180 },
+  "scale": "1",
+  "frameTags": [
+  ],
+  "layers": [
+   { "name": "BowIdle", "opacity": 255, "blendMode": "normal" },
+   { "name": "NeedHelpIdle", "opacity": 255, "blendMode": "normal" },
+   { "name": "Eating", "opacity": 255, "blendMode": "normal" },
+   { "name": "Idle", "opacity": 255, "blendMode": "normal" }
+  ],
+  "slices": [
+  ]
+ }
+}

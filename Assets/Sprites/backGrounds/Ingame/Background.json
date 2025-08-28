@@ -1,0 +1,87 @@
+{ "frames": [
+   {
+    "filename": "Layer 1_0",
+    "frame": { "x": 0, "y": 0, "w": 384, "h": 216 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 384, "h": 216 },
+    "sourceSize": { "w": 384, "h": 216 },
+    "duration": 100
+   },
+   {
+    "filename": "Layer 8_0",
+    "frame": { "x": 384, "y": 0, "w": 384, "h": 216 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 384, "h": 216 },
+    "sourceSize": { "w": 384, "h": 216 },
+    "duration": 100
+   },
+   {
+    "filename": "Layer 5_0",
+    "frame": { "x": 768, "y": 0, "w": 384, "h": 216 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 384, "h": 216 },
+    "sourceSize": { "w": 384, "h": 216 },
+    "duration": 100
+   },
+   {
+    "filename": "Layer 6_0",
+    "frame": { "x": 0, "y": 216, "w": 384, "h": 216 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 384, "h": 216 },
+    "sourceSize": { "w": 384, "h": 216 },
+    "duration": 100
+   },
+   {
+    "filename": "Layer 7_0",
+    "frame": { "x": 384, "y": 216, "w": 384, "h": 216 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 384, "h": 216 },
+    "sourceSize": { "w": 384, "h": 216 },
+    "duration": 100
+   },
+   {
+    "filename": "Layer 9_0",
+    "frame": { "x": 768, "y": 216, "w": 384, "h": 216 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 384, "h": 216 },
+    "sourceSize": { "w": 384, "h": 216 },
+    "duration": 100
+   },
+   {
+    "filename": "Layer 10_0",
+    "frame": { "x": 0, "y": 432, "w": 384, "h": 216 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 384, "h": 216 },
+    "sourceSize": { "w": 384, "h": 216 },
+    "duration": 100
+   }
+ ],
+ "meta": {
+  "app": "http://www.aseprite.org/",
+  "version": "1.2.21-dev",
+  "image": "Background.png",
+  "format": "RGBA8888",
+  "size": { "w": 1152, "h": 648 },
+  "scale": "1",
+  "frameTags": [
+  ],
+  "layers": [
+   { "name": "Layer 1", "opacity": 255, "blendMode": "normal" },
+   { "name": "Layer 8", "opacity": 255, "blendMode": "normal" },
+   { "name": "Layer 5", "opacity": 255, "blendMode": "normal" },
+   { "name": "Layer 6", "opacity": 255, "blendMode": "normal" },
+   { "name": "Layer 7", "opacity": 255, "blendMode": "normal" },
+   { "name": "Layer 9", "opacity": 255, "blendMode": "normal" },
+   { "name": "Layer 10", "opacity": 255, "blendMode": "normal" }
+  ],
+  "slices": [
+  ]
+ }
+}

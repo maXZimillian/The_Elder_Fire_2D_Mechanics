@@ -1,0 +1,17 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!221 &22100000
+AnimatorOverrideController:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: heroLightArmor
+  m_Controller: {fileID: 9100000, guid: 90219ec3b91a21a4da9c7b321e369427, type: 2}
+  m_Clips:
+  - m_OriginalClip: {fileID: 7400000, guid: aced1ef75394a8a4b97be44e0ca02c9f, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 6ed092d4fb57a4149a286ce8760fedf6, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: 5e8aa3fcf8165f843a3e859fb3c86847, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 615fd063a01b8bf408b26dba4111d985, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: 1dcbe87ca1c2c9840960721ede476ce2, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: b4e91677a2e9a804993ddab24859c2fd, type: 2}

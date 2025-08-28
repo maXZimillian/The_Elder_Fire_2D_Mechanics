@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/0_MainMenu.unity
+    guid: 2cda990e2423bbf4892e6590ba056729
+  - enabled: 0
+    path: Assets/Scenes/1_Village.unity
+    guid: e49a874996ceb51449c30012c659c410
+  - enabled: 1
+    path: Assets/Scenes/1.2_Village-Main.unity
+    guid: ac5d232cdbaf6714793c98f748b3044a
+  - enabled: 0
+    path: Assets/Scenes/2_Cave.unity
+    guid: 1457336a4c4cad546a7359b3bd714afe
+  - enabled: 0
+    path: Assets/Scenes/2.1_Cave-Rise.unity
+    guid: a2c4af6614c9e3949910c0c4fceafaed
+  - enabled: 0
+    path: Assets/Scenes/3_Forest.unity
+    guid: a81d666d0601c2b4e94d79b61c1007d2
+  - enabled: 0
+    path: Assets/Scenes/4_Swamp.unity
+    guid: 27049cfde860a064aad38e47e80fe970
+  - enabled: 0
+    path: Assets/Scenes/5_Final-Boss.unity
+    guid: eb970a5c684c3e448b2f1ac445e1d0b7
+  - enabled: 0
+    path: Assets/Scenes/6_Special.unity
+    guid: 77a13c11f24af5046a1923035020d51f
+  m_configObjects:
+    com.unity.adaptiveperformance.loader_settings: {fileID: 11400000, guid: 62610da2516ca814386537164c572600,
+      type: 2}
+    com.unity.adaptiveperformance.samsung.android.provider_settings: {fileID: 11400000,
+      guid: cca9fb4d960a27941b9ca2dc59628955, type: 2}
+    com.unity.adaptiveperformance.simulator.provider_settings: {fileID: 11400000,
+      guid: 467f75d7d8c6515499dacd61e7bee794, type: 2}

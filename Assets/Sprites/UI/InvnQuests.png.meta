@@ -1,0 +1,1109 @@
+fileFormatVersion: 2
+guid: 3bd589cec238bb9408e8dadba33ce386
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3428296307334922381
+    second: InvnQuests_0
+  - first:
+      213: -7055597728252701416
+    second: InvnQuests_2
+  - first:
+      213: 3629982552340455405
+    second: InvnQuests_1
+  - first:
+      213: -4653013868219226536
+    second: InvnQuests_3
+  - first:
+      213: 3255615420453601700
+    second: InvnQuests_4
+  - first:
+      213: -2761388654657479279
+    second: InvnQuests_5
+  - first:
+      213: 3334415882360394934
+    second: InvnQuests_6
+  - first:
+      213: 8026798250742802247
+    second: InvnQuests_7
+  - first:
+      213: 8658149763877648063
+    second: InvnQuests_8
+  - first:
+      213: -5429499785447241319
+    second: InvnQuests_9
+  - first:
+      213: 6061337034883014094
+    second: InvnQuests_10
+  - first:
+      213: 6389120324885720873
+    second: InvnQuests_11
+  - first:
+      213: 6540905179556631583
+    second: InvnQuests_12
+  - first:
+      213: -4276351081457209284
+    second: InvnQuests_13
+  - first:
+      213: -2997702847558810901
+    second: InvnQuests_14
+  - first:
+      213: -6259162605355471772
+    second: InvnQuests_15
+  - first:
+      213: 7768199584556642676
+    second: InvnQuests_16
+  - first:
+      213: -7878635942612402098
+    second: InvnQuests_17
+  - first:
+      213: -3946861320360799482
+    second: InvnQuests_18
+  - first:
+      213: 2326587391224390936
+    second: InvnQuests_19
+  - first:
+      213: -2522050475347511329
+    second: InvnQuests_20
+  - first:
+      213: 6213176363840288595
+    second: InvnQuests_21
+  - first:
+      213: -549502692181151931
+    second: InvnQuests_22
+  - first:
+      213: -1839204322326670196
+    second: InvnQuests_23
+  - first:
+      213: -7360403809888210227
+    second: InvnQuests_24
+  - first:
+      213: -3667288696321477915
+    second: InvnQuests_25
+  - first:
+      213: 6947131146164811016
+    second: InvnQuests_26
+  - first:
+      213: -678793511827084075
+    second: InvnQuests_27
+  - first:
+      213: 3796513888155491038
+    second: InvnQuests_28
+  - first:
+      213: -714586601712270520
+    second: InvnQuests_29
+  - first:
+      213: -6329303417117960163
+    second: InvnQuests_30
+  - first:
+      213: -371823520026590825
+    second: InvnQuests_31
+  - first:
+      213: 7554401850075158228
+    second: InvnQuests_32
+  - first:
+      213: -7731571137959459387
+    second: InvnQuests_33
+  - first:
+      213: -4950514552738599475
+    second: InvnQuests_34
+  - first:
+      213: -9190192975996222494
+    second: InvnQuests_35
+  - first:
+      213: -956379573284555808
+    second: InvnQuests_36
+  - first:
+      213: 6540828841244148123
+    second: InvnQuests_37
+  - first:
+      213: 5552131790517155981
+    second: InvnQuests_38
+  - first:
+      213: 2011511849102191152
+    second: InvnQuests_39
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 48
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 1
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: iPhone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: InvnQuests_0
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 118
+        width: 128
+        height: 96
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 37fb4802cae3c60d0800000000000000
+      internalID: -3428296307334922381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InvnQuests_2
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 108
+        width: 192
+        height: 108
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 815d1719f3b751e90800000000000000
+      internalID: -7055597728252701416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InvnQuests_1
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 86
+        width: 93
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: def5e1d16e9406230800000000000000
+      internalID: 3629982552340455405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InvnQuests_3
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 72
+        width: 93
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 856a3d12a8c2d6fb0800000000000000
+      internalID: -4653013868219226536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InvnQuests_4
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 57
+        width: 93
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4a1cb65d9f44e2d20800000000000000
+      internalID: 3255615420453601700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InvnQuests_5
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 42
+        width: 93
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 19dd85826a39da9d0800000000000000
+      internalID: -2761388654657479279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InvnQuests_6
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 23
+        width: 93
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6b413891499364e20800000000000000
+      internalID: 3334415882360394934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InvnQuests_7
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 9
+        width: 93
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 74760433b7ae46f60800000000000000
+      internalID: 8026798250742802247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InvnQuests_8
+      rect:
+        serializedVersion: 2
+        x: 197
+        y: 74
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fb63f00665de72870800000000000000
+      internalID: 8658149763877648063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InvnQuests_9
+      rect:
+        serializedVersion: 2
+        x: 197
+        y: 57
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9998b5c36ba86a4b0800000000000000
+      internalID: -5429499785447241319
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InvnQuests_10
+      rect:
+        serializedVersion: 2
+        x: 219
+        y: 57
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ecd1f1c3be13e1450800000000000000
+      internalID: 6061337034883014094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InvnQuests_11
+      rect:
+        serializedVersion: 2
+        x: 238
+        y: 57
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 92faa00a517baa850800000000000000
+      internalID: 6389120324885720873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InvnQuests_12
+      rect:
+        serializedVersion: 2
+        x: 257
+        y: 57
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f145cf80b96f5ca50800000000000000
+      internalID: 6540905179556631583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InvnQuests_13
+      rect:
+        serializedVersion: 2
+        x: 257
+        y: 74
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c30b2e6395957a4c0800000000000000
+      internalID: -4276351081457209284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InvnQuests_14
+      rect:
+        serializedVersion: 2
+        x: 238
+        y: 74
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: be2841584250666d0800000000000000
+      internalID: -2997702847558810901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InvnQuests_15
+      rect:
+        serializedVersion: 2
+        x: 219
+        y: 74
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 46ce06cd5ccf229a0800000000000000
+      internalID: -6259162605355471772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InvnQuests_16
+      rect:
+        serializedVersion: 2
+        x: 245
+        y: 91
+        width: 38
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 471f5dd4d503ecb60800000000000000
+      internalID: 7768199584556642676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InvnQuests_18
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 3
+        width: 26
+        height: 44
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6035a2e5a8ee939c0800000000000000
+      internalID: -3946861320360799482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InvnQuests_19
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 32
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 81525d0d7e2b94020800000000000000
+      internalID: 2326587391224390936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InvnQuests_20
+      rect:
+        serializedVersion: 2
+        x: 234
+        y: 12
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fd77e4f7470effcd0800000000000000
+      internalID: -2522050475347511329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InvnQuests_21
+      rect:
+        serializedVersion: 2
+        x: 254
+        y: 12
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 357bd8debf2a93650800000000000000
+      internalID: 6213176363840288595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InvnQuests_22
+      rect:
+        serializedVersion: 2
+        x: 274
+        y: 39
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 54feb6d7636cf58f0800000000000000
+      internalID: -549502692181151931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InvnQuests_23
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 8
+        width: 69
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c841b52d965d976e0800000000000000
+      internalID: -1839204322326670196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InvnQuests_24
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 2
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dc27e246bb79ad990800000000000000
+      internalID: -7360403809888210227
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InvnQuests_26
+      rect:
+        serializedVersion: 2
+        x: 653
+        y: 88
+        width: 81
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 805b43f48fa296060800000000000000
+      internalID: 6947131146164811016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InvnQuests_27
+      rect:
+        serializedVersion: 2
+        x: 762
+        y: 8
+        width: 5
+        height: 83
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5dce4bbb5e07496f0800000000000000
+      internalID: -678793511827084075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InvnQuests_28
+      rect:
+        serializedVersion: 2
+        x: 292
+        y: 81
+        width: 63
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eda5858344defa430800000000000000
+      internalID: 3796513888155491038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InvnQuests_29
+      rect:
+        serializedVersion: 2
+        x: 284
+        y: 25
+        width: 5
+        height: 56
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 843cfa395474516f0800000000000000
+      internalID: -714586601712270520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InvnQuests_30
+      rect:
+        serializedVersion: 2
+        x: 291
+        y: 25
+        width: 75
+        height: 56
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d189403831cc928a0800000000000000
+      internalID: -6329303417117960163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InvnQuests_31
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 95
+        width: 46
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7910ea18a7407daf0800000000000000
+      internalID: -371823520026590825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InvnQuests_32
+      rect:
+        serializedVersion: 2
+        x: 341
+        y: 95
+        width: 27
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4d6984c2570a6d860800000000000000
+      internalID: 7554401850075158228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InvnQuests_33
+      rect:
+        serializedVersion: 2
+        x: 421
+        y: 75
+        width: 55
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5c5834e7301f3b490800000000000000
+      internalID: -7731571137959459387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InvnQuests_34
+      rect:
+        serializedVersion: 2
+        x: 421
+        y: 63
+        width: 55
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dcd2d944e3d3c4bb0800000000000000
+      internalID: -4950514552738599475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InvnQuests_35
+      rect:
+        serializedVersion: 2
+        x: 483
+        y: 26
+        width: 75
+        height: 56
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2e384781e20e57080800000000000000
+      internalID: -9190192975996222494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InvnQuests_36
+      rect:
+        serializedVersion: 2
+        x: 580
+        y: 5
+        width: 58
+        height: 87
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0e33fef58d14ab2f0800000000000000
+      internalID: -956379573284555808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InvnQuests_37
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 7
+        width: 114
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b91ccf22d21b5ca50800000000000000
+      internalID: 6540828841244148123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InvnQuests_38
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 18
+        width: 114
+        height: 61
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d88bdef62722d0d40800000000000000
+      internalID: 5552131790517155981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InvnQuests_39
+      rect:
+        serializedVersion: 2
+        x: 390
+        y: 114
+        width: 55
+        height: 85
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 03aa93b8e535aeb10800000000000000
+      internalID: 2011511849102191152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      InvnQuests_0: -3428296307334922381
+      InvnQuests_1: 3629982552340455405
+      InvnQuests_10: 6061337034883014094
+      InvnQuests_11: 6389120324885720873
+      InvnQuests_12: 6540905179556631583
+      InvnQuests_13: -4276351081457209284
+      InvnQuests_14: -2997702847558810901
+      InvnQuests_15: -6259162605355471772
+      InvnQuests_16: 7768199584556642676
+      InvnQuests_18: -3946861320360799482
+      InvnQuests_19: 2326587391224390936
+      InvnQuests_2: -7055597728252701416
+      InvnQuests_20: -2522050475347511329
+      InvnQuests_21: 6213176363840288595
+      InvnQuests_22: -549502692181151931
+      InvnQuests_23: -1839204322326670196
+      InvnQuests_24: -7360403809888210227
+      InvnQuests_26: 6947131146164811016
+      InvnQuests_27: -678793511827084075
+      InvnQuests_28: 3796513888155491038
+      InvnQuests_29: -714586601712270520
+      InvnQuests_3: -4653013868219226536
+      InvnQuests_30: -6329303417117960163
+      InvnQuests_31: -371823520026590825
+      InvnQuests_32: 7554401850075158228
+      InvnQuests_33: -7731571137959459387
+      InvnQuests_34: -4950514552738599475
+      InvnQuests_35: -9190192975996222494
+      InvnQuests_36: -956379573284555808
+      InvnQuests_37: 6540828841244148123
+      InvnQuests_38: 5552131790517155981
+      InvnQuests_39: 2011511849102191152
+      InvnQuests_4: 3255615420453601700
+      InvnQuests_5: -2761388654657479279
+      InvnQuests_6: 3334415882360394934
+      InvnQuests_7: 8026798250742802247
+      InvnQuests_8: 8658149763877648063
+      InvnQuests_9: -5429499785447241319
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
